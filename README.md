@@ -1,4 +1,4 @@
-# Örnek Toptan – Web Sitesi
+# Carma Pastacılık – Web Sitesi
 
 Sayfalar: Ana Sayfa, Hakkımızda, Tedarikçilerimiz, İletişim (başvuru formu).
 Ek paket gerekmez; yalnızca **Python 3.9+** yeterlidir. Veritabanı SQLite'tır (`basvurular.db`, ilk çalıştırmada otomatik oluşur).
@@ -17,10 +17,10 @@ ADMIN_PASSWORD="guclu-bir-sifre" python3 server.py
 
 ## Neleri değiştirmelisiniz?
 
-1. **Firma adı, telefon, adres, e-posta:** `public/*.html` dosyalarında "Örnek Toptan", "0 (212) 000 00 00", "info@ornektoptan.com" vb. metinleri arayıp değiştirin.
+1. **Firma adı, telefon, adres, e-posta:** `public/*.html` dosyalarında "0 (212) 000 00 00", "0 (500) 000 00 00", "info@carmapastacilik.com" vb. metinleri arayıp değiştirin.
 2. **Fotoğraflar:** Çizgili gri kutular (`<div class="ph ...">`) yer tutucudur. Üstündeki HTML yorumu ne konulacağını söyler. Görseli `public/img/` içine koyup kutunun içine `<img src="img/dosya.jpg" alt="Açıklama">` ekleyin (kutu otomatik doldurulur).
 3. **Logo:** Her sayfanın üstündeki `.logo-mark` yerine `<img src="img/logo.svg" alt="">` koyabilirsiniz.
-4. **Tedarikçiler:** `tedarikcilerimiz.html` içindeki `<article class="card sup" data-cat="...">` bloklarını çoğaltıp düzenleyin. `data-cat` değeri: cikolata, krema, hammadde, dekor, ambalaj.
+4. **Tedarikçiler:** `tedarikcilerimiz.html` içindeki `<article class="card sup" data-cat="...">` bloklarını çoğaltıp düzenleyin. `data-cat` değeri: cikolata, krema, miks, dolgu, dekor.
 5. **Harita:** `iletisim.html` içindeki "Google Harita" kutusunu Google Haritalar'dan aldığınız iframe ile değiştirin.
 6. **Renk:** `public/css/style.css` başındaki `--red` değişkeni.
 

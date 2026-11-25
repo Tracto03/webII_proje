@@ -191,6 +191,10 @@ p { margin: 0 0 1em; }
 .sup[hidden] { display: none; }
 .sup-top { display: flex; align-items: center; gap: 1rem; }
 .sup-logo { width: 72px; height: 72px; border-radius: 14px; flex: none; border: 1px dashed var(--border); display: grid; place-items: center; font-size: .66rem; font-weight: 700; color: var(--muted); background: repeating-linear-gradient(45deg, var(--ph-a) 0 8px, var(--ph-b) 8px 16px); }
+.logo-box:has(img) { background: #fff; border-style: solid; padding: .65rem .9rem; }
+.logo-box img { width: 100%; height: 100%; object-fit: contain; }
+.sup-logo:has(img) { background: #fff; border-style: solid; padding: 6px; overflow: hidden; }
+.sup-logo img { width: 100%; height: 100%; object-fit: contain; }
 .sup h3 { margin: 0 0 .2rem; }
 .tag { display: inline-block; font-size: .74rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--accent-text); background: var(--red-soft); padding: .2rem .65rem; border-radius: 999px; }
 .sup-meta { display: flex; justify-content: space-between; color: var(--muted); font-size: .86rem; border-top: 1px solid var(--border); padding-top: .9rem; }
