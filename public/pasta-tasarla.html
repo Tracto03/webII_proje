@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="tr" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#c8102e">
+<link rel="icon" href="img/carma-favicon.png?v=6" type="image/png" sizes="128x128">
+<link rel="shortcut icon" href="favicon.ico?v=6">
+<link rel="apple-touch-icon" href="img/carma-favicon.png?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=6">
+<link rel="stylesheet" href="css/pasta-tasarla.css?v=6">
+<script src="js/theme.js?v=6"></script>
+<title>Pasta Tasarla | Carma Pastacılık</title>
+<meta name="description" content="Tek pasta ya da fırın-pastane çoklu üretim listesi tasarlayın; Carma Pastacılık güncel stok listesindeki tüm uygun ürünleri gramajlarıyla tek ekranda görün ve PDF/teklif alın.">
+</head>
+<body>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+
+<div class="topbar"><div class="container">
+  <span><svg width="14" height="14" style="vertical-align:-2px;margin-right:6px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hafta içi 08:30 – 18:00 · Cumartesi 09:00 – 14:00</span>
+  <span><a href="tel:+902122623958">+90 212 262 39 58</a><span class="sep">|</span><a href="mailto:info@carmapastacilik.com">info@carmapastacilik.com</a></span>
+</div></div>
+
+<header class="header"><div class="container">
+  <a class="logo" href="index.html" aria-label="Carma Pastacılık ana sayfa">
+    <img class="logo-img logo-light" src="img/logo.png?v=6" alt="Carma Pastacılık">
+    <img class="logo-img logo-dark" src="img/logo-dark.png?v=6" alt="Carma Pastacılık">
+  </a>
+  <nav class="nav" id="menu" aria-label="Ana menü">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="urunlerimiz.html">Ürünlerimiz</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="tedarikcilerimiz.html">Tedarikçilerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="pasta-tasarla.html" class="nav-studio active" aria-current="page">Pasta Tasarla</a>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn theme-toggle" type="button" aria-label="Karanlık / aydınlık modu değiştir">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 13A9 9 0 1111 3a7 7 0 0010 10z"/></svg>
+    </button>
+    <a class="btn btn-primary header-cta" href="iletisim.html#basvuru">Bizimle Çalışın</a>
+    <button class="icon-btn menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</div></header>
+
+<!-- Sadece Yazdır / PDF sırasında görünen kurumsal başlık -->
+<div class="print-only-header">
+  <div class="print-brand">
+    <img src="img/logo.png?v=6" alt="Carma Pastacılık">
+    <div>
+      <strong>Carma Pastacılık · Reçete &amp; Hammadde Listesi</strong>
+      <span>Kocatepe, Yemişmeydanı Sk C Blok No:519, Bayrampaşa/İstanbul · +90 212 262 39 58 · +90 530 780 91 46 · info@carmapastacilik.com</span>
+    </div>
+  </div>
+  <div id="print-cake-summary" class="print-cake-summary"></div>
+</div>
+
+<main id="icerik">
+
+<section class="page-hero">
+  <div class="container">
+    <div class="crumbs"><a href="index.html">Ana Sayfa</a> / Pasta Tasarla</div>
+    <span class="eyebrow">Tek Pasta &amp; Çoklu Fırın Üretim Planlayıcı</span>
+    <h1>Pasta Tasarım Atölyesi</h1>
+    <p class="lead">İster tek bir pasta tasarlayın, ister fırın ve pastane vitrininizdeki <strong>birden fazla farklı pastayı tek üretim listesinde toplayın</strong>; ortak hammaddeleri birleştirip stoktaki tüm ürünleri gramajlarıyla eksiksiz listeleyelim.</p>
+  </div>
+</section>
+
+<section class="section studio-presets-sec">
+  <div class="container">
+    <div class="preset-bar">
+      <span class="preset-label">Hızlı Reçete Yükle:</span>
+      <div class="preset-buttons">
+        <button type="button" class="chip preset-btn" data-preset="cikolata-krokan">Çikolatalı &amp; Krokanlı</button>
+        <button type="button" class="chip preset-btn" data-preset="dubai-fistik">Antep Fıstıklı &amp; Kadayıflı</button>
+        <button type="button" class="chip preset-btn" data-preset="red-velvet-butik">Red Velvet &amp; Donuk Meyveli</button>
+        <button type="button" class="chip preset-btn" data-preset="lotus-cheesecake">Lotus &amp; Karamelli Cheesecake</button>
+        <button type="button" class="chip preset-btn" data-preset="kestane-fistik">Kestaneli &amp; Fıstıklı Davet</button>
+      </div>
+      <button type="button" class="btn btn-primary bakery-pack-btn" id="btn-firin-paketi">+ Fırın Vitrin Paketi Ekle (4 Pasta)</button>
+    </div>
+  </div>
+</section>
+
+<!-- FIRIN / PASTANE ÇOKLU ÜRETİM LİSTESİ PANELİ -->
+<section class="section bakery-queue-sec" id="bakery-queue-sec">
+  <div class="container">
+    <div class="bakery-box">
+      <div class="bakery-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom:.2rem">Fırın &amp; Pastaneler İçin Çoklu Üretim Çözümü</span>
+          <h2>Üretim Listesi (Çoklu Pasta Birleştirici)</h2>
+          <p>Birden fazla çeşit pasta yapan işletmeler her pastayı ayrı tasarlayıp bu listeye ekleyebilir; sistem <strong>tüm pastaların ortak ve farklı hammaddelerini tek bir tedarik listesinde</strong> birleştirir.</p>
+        </div>
+        <div class="bakery-controls">
+          <div class="mode-switch" role="group" aria-label="Liste görünüm modu">
+            <button type="button" class="mode-btn on" id="mode-active" data-list-mode="active">Aktif Pasta</button>
+            <button type="button" class="mode-btn" id="mode-batch" data-list-mode="batch">Tüm Üretim Listesi (<span id="batch-count">0</span>)</button>
+          </div>
+          <button type="button" class="text-action" id="btn-batch-clear" hidden>Listeyi Temizle</button>
+        </div>
+      </div>
+      <div class="bakery-items" id="bakery-items">
+        <p class="bakery-empty">Henüz üretim listesine pasta eklenmedi. Aşağıda pastanızı tasarlayıp sağdaki <strong>“+ Üretim Listesine Ekle”</strong> butonuna basabilir veya yukarıdan <strong>“Fırın Vitrin Paketi Ekle (4 Pasta)”</strong> ile çoklu üretimi hemen deneyebilirsiniz.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section studio-main">
+  <div class="container studio-layout">
+
+    <div class="studio-steps">
+
+      <article class="step-box">
+        <div class="step-head">
+          <span class="step-num">1</span>
+          <div>
+            <h2>Pasta Tabanı (Kek / Hamur)</h2>
+            <p>Pastanın ana taşıyıcı katmanını ve kek aromasını belirleyin.</p>
+          </div>
+        </div>
+        <div class="opt-grid c2" data-radio-group="taban">
+          <button type="button" class="opt-card on" data-value="sade" aria-pressed="true">
+            <span class="opt-swatch" style="background:#f3d79e"></span>
+            <span class="opt-body"><strong>Sade Pandispanya</strong><small>Vizyon ve Zeelandia sade pandispanya / kek miksi.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="cikolata" aria-pressed="false">
+            <span class="opt-swatch" style="background:#4b2b1f"></span>
+            <span class="opt-body"><strong>Kakaolu / Çikolatalı Kek</strong><small>Kakaolu pandispanya, çikolatalı kek miksi ve toz kakao.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="red-velvet" aria-pressed="false">
+            <span class="opt-swatch" style="background:#a71d31"></span>
+            <span class="opt-body"><strong>Red Velvet (Kırmızı Kadife)</strong><small>Vizyon ve Pate's kırmızı kadife kek miksi.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="renkli-velvet" aria-pressed="false">
+            <span class="opt-swatch" style="background:linear-gradient(135deg,#252229,#562d66,#2f7d4b,#e07a22)"></span>
+            <span class="opt-body"><strong>Black / Purple / Green / Orange Velvet</strong><small>FO ve Vizyon renkli özel kadife kek miksleri.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="browni" aria-pressed="false">
+            <span class="opt-swatch" style="background:#311b13"></span>
+            <span class="opt-body"><strong>Brownie / Islak Kek</strong><small>Zeelandia Brownie, Vizyon Islak Kek ve Sufle miksi.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="aromali" aria-pressed="false">
+            <span class="opt-swatch" style="background:#d98b3c"></span>
+            <span class="opt-body"><strong>Meyveli / Karamelize Bisküvili Kek</strong><small>Vizyon meyveli veya karamelize bisküvili özel kek miksi.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="cheesecake" aria-pressed="false">
+            <span class="opt-swatch" style="background:#f7ebd2"></span>
+            <span class="opt-body"><strong>Soğuk Cheesecake (Bisküvili)</strong><small>Vizyon Soğuk Cheesecake ve Lotus / Oreo taban.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="tartolet" aria-pressed="false">
+            <span class="opt-swatch" style="background:#d8aa6e"></span>
+            <span class="opt-body"><strong>Tartolet / Kedi Dili Tabanı</strong><small>Hazır sade-kakaolu tartolet veya Savoiardi kedi dili.</small></span>
+          </button>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head">
+          <span class="step-num">2</span>
+          <div>
+            <h2>Kat Sayısı, Form &amp; Ölçek</h2>
+            <p>Seçtiğiniz form ve ölçeğe göre stoktaki uygun pasta altlıkları otomatik eşleşir.</p>
+          </div>
+        </div>
+        <div class="sub-field">
+          <span class="sub-label">Kat Sayısı</span>
+          <div class="seg-row c4" data-seg-group="kat">
+            <button type="button" class="seg-btn" data-value="1">1 Katlı</button>
+            <button type="button" class="seg-btn on" data-value="2">2 Katlı</button>
+            <button type="button" class="seg-btn" data-value="3">3 Katlı</button>
+            <button type="button" class="seg-btn" data-value="4">4 Katlı (Davet)</button>
+          </div>
+        </div>
+        <div class="sub-field">
+          <span class="sub-label">Pasta Formu</span>
+          <div class="seg-row c3" data-seg-group="form">
+            <button type="button" class="seg-btn on" data-value="yuvarlak">Yuvarlak Klasik</button>
+            <button type="button" class="seg-btn" data-value="kare">Kare / Tepsi</button>
+            <button type="button" class="seg-btn" data-value="baton">Baton / Rulo</button>
+          </div>
+        </div>
+        <div class="sub-field">
+          <span class="sub-label">Porsiyon / İmalat Ölçeği</span>
+          <div class="seg-row c4" data-seg-group="porsiyon">
+            <button type="button" class="seg-btn" data-value="8-10">8–10 Kişilik</button>
+            <button type="button" class="seg-btn on" data-value="15-20">15–20 Kişilik</button>
+            <button type="button" class="seg-btn" data-value="30-50">30–50 Kişilik</button>
+            <button type="button" class="seg-btn" data-value="100+">100+ (Toplu)</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head">
+          <span class="step-num">3</span>
+          <div>
+            <h2>Ara Kat Kreması</h2>
+            <p>Kek katmanlarını birbirine bağlayan ana krema dokusunu seçin.</p>
+          </div>
+        </div>
+        <div class="opt-grid c2" data-radio-group="krema">
+          <button type="button" class="opt-card on" data-value="patisseri" aria-pressed="true">
+            <span class="opt-swatch" style="background:#fff2cc"></span>
+            <span class="opt-body"><strong>Krem Patisseri (Pastacı Kreması)</strong><small>FO, Ovalette, Sudem ve Vizyon krem patiseri çeşitleri.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="hazir-krema" aria-pressed="false">
+            <span class="opt-swatch" style="background:#fdf6e3"></span>
+            <span class="opt-body"><strong>Hazır Pastacılık Kreması</strong><small>Vizyon vanilyalı hazır / pişmeli krema ve Vala krema.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="santi" aria-pressed="false">
+            <span class="opt-swatch" style="background:#ffffff"></span>
+            <span class="opt-body"><strong>Sıvı / Toz Krem Şanti Bazlı</strong><small>Hoplà, Bianca, Vizyon Ricca/Perla, Whippak ve Ovalette.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="ganaj" aria-pressed="false">
+            <span class="opt-swatch" style="background:#5a3322"></span>
+            <span class="opt-body"><strong>Çikolatalı Ganaj Krema</strong><small>Callebaut / Elit / Vizyon kuvertür ve sıvı şanti ganajı.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="beyaz-pul" aria-pressed="false">
+            <span class="opt-swatch" style="background:#f9f1dc"></span>
+            <span class="opt-body"><strong>Beyaz / Sütlü Pul Çikolatalı Krema</strong><small>Callebaut Drop, Altınmarka ve Vizyon pul çikolatalı.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="mousse" aria-pressed="false">
+            <span class="opt-swatch" style="background:#f7e2d4"></span>
+            <span class="opt-body"><strong>Mousse / Şarlot (Jelatin &amp; Pelte)</strong><small>Vizyon Pelteleştirici, Jelpo, 240 Bloom jelatin ve Şarlot.</small></span>
+          </button>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head">
+          <span class="step-num">4</span>
+          <div>
+            <h2>İç Dolgu (Dolgulu / Dolgusuz)</h2>
+            <p>Krema katmanlarının içinde ekstra meyve, donuk meyve, çikolata veya kadayıflı fıstık dolgusu olsun mu?</p>
+          </div>
+        </div>
+        <div class="seg-row c2" data-seg-group="dolgulu">
+          <button type="button" class="seg-btn on" data-value="evet">Dolgulu Olsun</button>
+          <button type="button" class="seg-btn" data-value="hayir">Dolgusuz (Sadece Kek + Krema)</button>
+        </div>
+        <div id="dolgu-secenekleri" class="sub-box">
+          <span class="sub-label">Dolgu Çeşitlerini Seçin (Birden fazla seçilebilir)</span>
+          <div class="opt-grid c2" data-multi-group="dolgular">
+            <button type="button" class="opt-card on" data-value="meyve-dolgu" aria-pressed="true">
+              <span class="opt-swatch" style="background:#d6335c"></span>
+              <span class="opt-body"><strong>Hazır Meyveli Pastacılık Dolgusu</strong><small>Vizyon, Ovalette, FO ve Furisan meyveli dolgular.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="donuk-meyve" aria-pressed="false">
+              <span class="opt-swatch" style="background:#6d1d45"></span>
+              <span class="opt-body"><strong>Donuk Meyveler (Taneli)</strong><small>Donuk frambuaz, böğürtlen, yaban mersini, vişne, çilek.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="visne-konserve" aria-pressed="false">
+              <span class="opt-swatch" style="background:#7a1026"></span>
+              <span class="opt-body"><strong>Vişne / Şeftali / Armut Konserve</strong><small>Furisan ve Özüm klasik pastalık meyve konserveleri.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="kestane" aria-pressed="false">
+              <span class="opt-swatch" style="background:#8a5632"></span>
+              <span class="opt-body"><strong>Kestane (Bütün / Kırık / Püre)</strong><small>Furisan kestane çeşitleri ile klasik kış pastaları.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="fistik-kadayif" aria-pressed="false">
+              <span class="opt-swatch" style="background:#7ca342"></span>
+              <span class="opt-body"><strong>Antep Fıstıklı Kadayıflı Krema</strong><small>Vizyon Select kadayıflı fıstık kreması (Dubai stili).</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="special-cikolata" aria-pressed="false">
+              <span class="opt-swatch" style="background:#3c1f14"></span>
+              <span class="opt-body"><strong>Special Çikolata &amp; Gofretli Dolgu</strong><small>Ovalette çikolatalı dolgu ve Crunchy Cream gofretli.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="pralin" aria-pressed="false">
+              <span class="opt-swatch" style="background:#7d4927"></span>
+              <span class="opt-body"><strong>Fındık / Tahinli Pralin Dolgu</strong><small>Cake's City, Vizyon Bakestable, Pate's ve Nutella.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="biskuvi-dolgu" aria-pressed="false">
+              <span class="opt-swatch" style="background:#b06d38"></span>
+              <span class="opt-body"><strong>Lotus / Karamelize Bisküvi / Oreo</strong><small>Lotus Spread, Vizyon Karamelize Bisküvi Kreması, Oreo.</small></span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head step-head-row">
+          <div class="step-head-left">
+            <span class="step-num">5</span>
+            <div>
+              <h2>İç Çıtır &amp; Parça Katmanı</h2>
+              <p>Kesildiğinde ağızda kıtırlık ve ekstra lezzet veren stoklu iç malzemeler.</p>
+            </div>
+          </div>
+          <button type="button" class="text-action" id="citir-temizle">Temizle</button>
+        </div>
+        <div class="opt-grid c2" data-multi-group="citirlar">
+          <button type="button" class="opt-card" data-value="krokan" aria-pressed="false">
+            <span class="opt-swatch" style="background:#c9842b"></span>
+            <span class="opt-body"><strong>Klasik / Lüks Krokan</strong><small>Karışık Krokan (2 kg) ve Karışık Krokan Lüks (1 kg).</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="krep-pirinc" aria-pressed="false">
+            <span class="opt-swatch" style="background:#d99a4e"></span>
+            <span class="opt-body"><strong>Krep Kırığı &amp; Pirinç Patlağı</strong><small>Korinitta krep kırığı ve Alba/PRM pirinç patlağı çıtırı.</small></span>
+          </button>
+          <button type="button" class="opt-card on" data-value="damla-cikolata" aria-pressed="true">
+            <span class="opt-swatch" style="background:#402218"></span>
+            <span class="opt-body"><strong>Damla / Parça Çikolata</strong><small>Alba, Altınmarka, Efes ve Vizyon damla-parça çeşitleri.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="findik" aria-pressed="false">
+            <span class="opt-swatch" style="background:#b8804a"></span>
+            <span class="opt-body"><strong>Fındık (İç / File / Pirinç / Toz)</strong><small>Kavrulmuş pirinç, file ve Gire toz fındık seçenekleri.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="antep-fistigi" aria-pressed="false">
+            <span class="opt-swatch" style="background:#7ca342"></span>
+            <span class="opt-body"><strong>Antep Fıstığı</strong><small>Kırmızı iç, file, pirinç ve toz Antep fıstığı.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="ceviz-badem" aria-pressed="false">
+            <span class="opt-swatch" style="background:#c29463"></span>
+            <span class="opt-body"><strong>Ceviz / Badem</strong><small>Kelebek/pirinç/toz ceviz ve file/beyaz/toz badem.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="hindistan-cevizi" aria-pressed="false">
+            <span class="opt-swatch" style="background:#f3f2ee"></span>
+            <span class="opt-body"><strong>Hindistan Cevizi</strong><small>Sütlü ve meyveli pastalar için yağlı Hindistan cevizi.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="uzum-yerfistigi" aria-pressed="false">
+            <span class="opt-swatch" style="background:#6e4b3a"></span>
+            <span class="opt-body"><strong>Kuru Üzüm / Yer Fıstığı</strong><small>Kuru üzüm, kuş üzümü ve kavrulmuş yer fıstığı.</small></span>
+          </button>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head">
+          <span class="step-num">6</span>
+          <div>
+            <h2>Dış Kaplama Stili</h2>
+            <p>Pastanın dış görünümünü ve vitrin dayanıklılığını belirleyen kaplama türü.</p>
+          </div>
+        </div>
+        <div class="opt-grid c2" data-radio-group="kaplama">
+          <button type="button" class="opt-card on" data-value="santi" aria-pressed="true">
+            <span class="opt-swatch" style="background:#fffdf9"></span>
+            <span class="opt-body"><strong>Sıvama Krem Şanti</strong><small>Hoplà, Bianca, Vizyon ve Whippak ile pürüzsüz sıvama.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="seker-hamuru" aria-pressed="false">
+            <span class="opt-swatch" style="background:#fde3e8"></span>
+            <span class="opt-body"><strong>Şeker Hamuru (Butik · 17 Renk)</strong><small>Şeker &amp; Sugar ve Dr. Paste şeker hamuru çeşitleri.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="ayna-jel" aria-pressed="false">
+            <span class="opt-swatch" style="background:#c8102e"></span>
+            <span class="opt-body"><strong>Parlak Ayna Sos / Jöle</strong><small>Vizyon Chococover, Easy Jel, Dekojel, FO/Limpo/Repo jel.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="ganaj" aria-pressed="false">
+            <span class="opt-swatch" style="background:#3b1f15"></span>
+            <span class="opt-body"><strong>Gerçek Çikolata Ganaj</strong><small>Callebaut, Elit, Vizyon kuvertür veya Ovalette/Pate's ganaj.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="kokolin" aria-pressed="false">
+            <span class="opt-swatch" style="background:#7a432b"></span>
+            <span class="opt-body"><strong>Konfiseri / Kokolin Kaplama</strong><small>Ovalette konfiseri ve Vizyon Select pastalık kokolin.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="naked" aria-pressed="false">
+            <span class="opt-swatch" style="background:repeating-linear-gradient(180deg,#e7c58a 0 6px,#fff8e7 6px 11px)"></span>
+            <span class="opt-body"><strong>Naked Cake (Kaplamasız)</strong><small>Kek ve krema katlarının kenardan göründüğü rustik stil.</small></span>
+          </button>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head">
+          <span class="step-num">7</span>
+          <div>
+            <h2>Renklendirme &amp; Üst Akışkan Sos (Drip)</h2>
+            <p>Özel renk teması, metalik sprey/varak ve üst akışkan sos detayını belirleyin.</p>
+          </div>
+        </div>
+        <div class="sub-field">
+          <span class="sub-label">Renk / Gıda Boyası &amp; Varak</span>
+          <div class="seg-row c2" data-seg-group="renkli">
+            <button type="button" class="seg-btn on" data-value="dogal">Doğal Renginde</button>
+            <button type="button" class="seg-btn" data-value="renkli">Renkli / Metalik Tema (Gıda Boyası &amp; Varak)</button>
+          </div>
+        </div>
+        <div class="sub-field">
+          <span class="sub-label">Üst Akışkan Sos / Topping</span>
+          <div class="opt-grid c2" data-radio-group="sos">
+            <button type="button" class="opt-card" data-value="yok" aria-pressed="false">
+              <span class="opt-swatch" style="background:var(--bg-alt)"></span>
+              <span class="opt-body"><strong>Akışkan Sos İstemiyorum</strong><small>Sade ve net üst yüzey.</small></span>
+            </button>
+            <button type="button" class="opt-card on" data-value="cikolata-topping" aria-pressed="true">
+              <span class="opt-swatch" style="background:#3e2015"></span>
+              <span class="opt-body"><strong>Çikolata / Beyaz Çikolata Sos</strong><small>Vizyon Topping, Chocodeli ve Callei/Drou akışkan soslar.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="karamel-topping" aria-pressed="false">
+              <span class="opt-swatch" style="background:#c57b24"></span>
+              <span class="opt-body"><strong>Karamel Topping &amp; Kaplama</strong><small>Vizyon Karamel Topping, Chococover ve Trileçe Karamel.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="meyve-topping" aria-pressed="false">
+              <span class="opt-swatch" style="background:#d9264e"></span>
+              <span class="opt-body"><strong>Meyveli Topping Sos</strong><small>Çilek, frambuaz, muz ve Decocover meyveli soslar.</small></span>
+            </button>
+            <button type="button" class="opt-card" data-value="dekor-sos" aria-pressed="false">
+              <span class="opt-swatch" style="background:#6d3b2c"></span>
+              <span class="opt-body"><strong>Glazür &amp; Parlatıcı Sprey</strong><small>Şeker &amp; Sugar siyah glazür ve Dr. Gusto parlatıcı sprey.</small></span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="step-box">
+        <div class="step-head step-head-row">
+          <div class="step-head-left">
+            <span class="step-num">8</span>
+            <div>
+              <h2>Üst Dekorasyon &amp; Son Dokunuş</h2>
+              <p>Stoktaki dekor ürünleri arasından pastanızın vitrin süslemesini seçin.</p>
+            </div>
+          </div>
+          <button type="button" class="text-action" id="dekor-temizle">Temizle</button>
+        </div>
+        <div class="opt-grid c2" data-multi-group="dekorlar">
+          <button type="button" class="opt-card on" data-value="dekor-cikolata" aria-pressed="true">
+            <span class="opt-swatch" style="background:#4b291d"></span>
+            <span class="opt-body"><strong>Dekor, Bukle &amp; Hasır Çikolatalar</strong><small>Barlo bukle, Korinitta hasır ve çikolata figürleri.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="draje" aria-pressed="false">
+            <span class="opt-swatch" style="background:linear-gradient(135deg,#f4b400,#c8102e,#3b82f6)"></span>
+            <span class="opt-body"><strong>Draje, Vermiçelli &amp; Çokofleks</strong><small>Dr. Gusto Arjantin/boncuk, Bonibon ve Alba vermiçelli.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="pikola" aria-pressed="false">
+            <span class="opt-swatch" style="background:#5f402e"></span>
+            <span class="opt-body"><strong>Mat Fıstık &amp; Pirinç Patlağı</strong><small>Sütlü mat fıstık draje ve altın/gümüş/çikolata patlaklar.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="kuruyemis-dekor" aria-pressed="false">
+            <span class="opt-swatch" style="background:#7fa446"></span>
+            <span class="opt-body"><strong>Kuruyemiş Kenar / Üst Süsleme</strong><small>Antep fıstığı, file fındık, file badem ve kelebek ceviz.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="biskuvi-dekor" aria-pressed="false">
+            <span class="opt-swatch" style="background:#a86432"></span>
+            <span class="opt-body"><strong>Oreo / Lotus Bisküvi &amp; Crumble</strong><small>Lotus Biscoff, crumble ve Oreo kırıntı süsleme.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="makaron" aria-pressed="false">
+            <span class="opt-swatch" style="background:#f39bb1"></span>
+            <span class="opt-body"><strong>Hazır Makaron Dekoru</strong><small>6'lı paket hazır makaron ile butik üst sunum.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="kiraz-meyve" aria-pressed="false">
+            <span class="opt-swatch" style="background:#b91c1c"></span>
+            <span class="opt-body"><strong>Kiraz / Donuk Meyve / Kestane</strong><small>Furisan kiraz/kestane şekerleme veya donuk orman meyvesi.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="kakao-pudra" aria-pressed="false">
+            <span class="opt-swatch" style="background:linear-gradient(135deg,#5c3422 50%,#f8f8f8 50%)"></span>
+            <span class="opt-body"><strong>Toz Kakao / Erimeyen Pudra Şekeri</strong><small>Callebaut kakao veya Zeelandia Mont Blanc pudra serpme.</small></span>
+          </button>
+          <button type="button" class="opt-card" data-value="kutlama-sus" aria-pressed="false">
+            <span class="opt-swatch" style="background:linear-gradient(135deg,#e5b73b,#f7e097)"></span>
+            <span class="opt-body"><strong>Mum, Maytap, Gül &amp; Kutlama Süsü</strong><small>Gold/gümüş mumlar, maytap, şeker gül ve yazı plakası.</small></span>
+          </button>
+        </div>
+      </article>
+
+    </div>
+
+    <aside class="studio-sidebar" aria-label="Canlı pasta önizlemesi ve özet">
+      <div class="preview-card">
+        <div class="preview-top">
+          <div>
+            <span class="eyebrow" style="margin-bottom:.25rem">Canlı Katman Önizleme</span>
+            <h3>Aktif Pasta</h3>
+          </div>
+          <span class="preview-badge" id="preview-badge">2 Katlı · 15–20 Kişilik</span>
+        </div>
+
+        <div class="cake-stage">
+          <div id="cake-visual" class="cake-visual" aria-live="polite"></div>
+        </div>
+
+        <dl class="summary-list" id="summary-list"></dl>
+
+        <div class="chef-tip">
+          <strong>Şefin İmalat Notu</strong>
+          <p id="chef-tip-text"></p>
+        </div>
+
+        <!-- Fırın / İşletme İçin Üretim Listesine Ekleme Kutusu -->
+        <div class="add-batch-box">
+          <label for="cake-name-input">Pasta Adı &amp; Üretim Adedi (Fırın / Pastane)</label>
+          <div class="add-batch-row">
+            <input id="cake-name-input" type="text" maxlength="60" placeholder="Örn: Vitrin Çikolatalı">
+            <input id="cake-qty-input" type="number" min="1" max="500" value="1" aria-label="Pasta adedi">
+          </div>
+          <button type="button" class="btn btn-primary full-btn" id="btn-add-batch">+ Üretim Listesine Ekle</button>
+        </div>
+
+        <div class="preview-actions">
+          <a href="#urun-onerileri" class="btn btn-ghost full-btn">
+            Tüm Önerilen Ürünleri Gör (<span id="rec-count-badge">0</span>)
+          </a>
+          <button type="button" class="btn btn-ghost full-btn" id="btn-sifirla">Aktif Pastayı Sıfırla</button>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<!-- SADE, EKSİKSİZ, BAĞLANTISIZ STOK ÜRÜN LİSTESİ -->
+<section class="section alt rec-section" id="urun-onerileri">
+  <div class="container">
+    <div class="rec-header">
+      <div>
+        <span class="eyebrow" id="rec-eyebrow">Güncel Depo Stoğu · Tüm Ürünler Açık Liste</span>
+        <h2 id="rec-title">Bu Pasta İçin Bizden Alabileceğiniz Tüm Ürünler</h2>
+        <p class="lead">Başka bir sayfaya gitmenize gerek kalmadan eşleşen <strong>tüm stok ürünleri ve gramajları</strong> aşağıda sade liste halinde gösterilir. Mutfağınızda hazır bulunanların işaretini kaldırıp doğrudan teklif isteyebilir veya eksiksiz PDF alabilirsiniz.</p>
+      </div>
+      <div class="rec-meta" id="rec-meta">Yükleniyor…</div>
+    </div>
+
+    <div class="rec-toolbar">
+      <div class="filters" id="rec-filters" role="group" aria-label="Kullanım alanına göre filtrele" style="margin-bottom:0">
+        <button type="button" class="chip on" data-rec-filter="all" aria-pressed="true">Tümü</button>
+        <button type="button" class="chip" data-rec-filter="taban" aria-pressed="false">Taban / Kek</button>
+        <button type="button" class="chip" data-rec-filter="krema-dolgu" aria-pressed="false">Krema &amp; Dolgu</button>
+        <button type="button" class="chip" data-rec-filter="doku" aria-pressed="false">İç Çıtır / Doku</button>
+        <button type="button" class="chip" data-rec-filter="kaplama-sos" aria-pressed="false">Kaplama &amp; Sos</button>
+        <button type="button" class="chip" data-rec-filter="dekor-ekipman" aria-pressed="false">Dekor &amp; Ekipman</button>
+      </div>
+      <div class="rec-toolbar-right">
+        <input type="search" id="rec-search" class="rec-search-input" placeholder="Listede ürün veya marka ara…" aria-label="Önerilen ürünlerde ara">
+        <button type="button" class="chip" id="btn-select-all">Tümünü Seç</button>
+        <button type="button" class="chip" id="btn-deselect-all">Seçimi Kaldır</button>
+      </div>
+    </div>
+
+    <div class="rec-groups" id="rec-groups"></div>
+
+    <div class="rec-cta-bar">
+      <div>
+        <h3>Seçili ürünlerle hemen teklif alın veya PDF yazdırın</h3>
+        <p>İşaretli tüm ürünler gramajlarıyla birlikte düzenli biçimde iletişim formuna aktarılır; Yazdır / PDF çıktısı gizli ürün bırakmadan tüm listeyi verir.</p>
+      </div>
+      <div class="rec-cta-actions">
+        <button type="button" class="btn btn-primary" id="btn-teklif-iste">Seçili Ürünlerle Teklif İste</button>
+        <button type="button" class="btn btn-ghost" id="btn-kopyala">Listeyi Kopyala</button>
+        <button type="button" class="btn btn-ghost" id="btn-yazdir">Yazdır / PDF</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<div class="studio-toast" id="studio-toast" role="status" aria-live="polite"></div>
+
+<footer class="footer"><div class="container">
+  <div class="footer-grid">
+    <div>
+      <a class="logo" href="index.html" aria-label="Carma Pastacılık ana sayfa"><img class="logo-img" src="img/logo-dark.png?v=6" alt="Carma Pastacılık"></a>
+      <p>2019'dan beri kaliteli pastacılık hammaddelerini doğru fiyatla ve zamanında İstanbul genelindeki imalathanelere ulaştırıyoruz.</p>
+    </div>
+    <div>
+      <h4>Sayfalar</h4>
+      <a href="index.html">Ana Sayfa</a>
+      <a href="urunlerimiz.html">Ürünlerimiz</a>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="tedarikcilerimiz.html">Tedarikçilerimiz</a>
+      <a href="iletisim.html">İletişim</a>
+      <a href="pasta-tasarla.html">Pasta Tasarla</a>
+    </div>
+    <div>
+      <h4>İletişim</h4>
+      <p>Kocatepe, Yemişmeydanı Sk C Blok No:519<br>Bayrampaşa / İstanbul</p>
+      <a href="tel:+902122623958">+90 212 262 39 58</a>
+      <a href="mailto:info@carmapastacilik.com">info@carmapastacilik.com</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="yil">2026</span> Carma Pastacılık. Tüm hakları saklıdır.</span>
+    <span>Yalnızca ticari müşterilere toptan satış ve İstanbul içi teslimat yapılır.</span>
+  </div>
+</div></footer>
+
+<script src="js/urunler-data.js?v=6"></script>
+<script src="js/main.js?v=6"></script>
+<script src="js/pasta-tasarla.js?v=6"></script>
+</body>
+</html>

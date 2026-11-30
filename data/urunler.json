@@ -1,0 +1,3694 @@
+[
+  {
+    "slug": "pastacilik-urunleri",
+    "title": "Pastacılık Ürünleri",
+    "short": "Miksler, kaplama sosları, dolgular, kremalar, şuruplar, şeker hamurları",
+    "desc": "Kek ve kurabiye miksleri, kaplama sosları, jöleler, dolgu çeşitleri, krem şanti, pastacılık kremaları, şuruplar, şeker hamurları ve yardımcı hammaddeler.",
+    "img": "img/urunler/cat-pastacilik-urunleri.jpg",
+    "items": [
+      {
+        "slug": "kek-ve-kurabiye-miksleri",
+        "title": "Kek ve Kurabiye Miksleri",
+        "img": "img/urunler/kek-ve-kurabiye-miksleri.jpg",
+        "urunler": [
+          {
+            "urun": "FO Koyu Kakaolu Kadife Kek Karışımı",
+            "miktar": "10 kg",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "FO Mor Kadife Kek Miksi",
+            "miktar": "10 kg",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "FO Yeşil Kadife Kek Karışımı",
+            "miktar": "10 kg",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Pate's Red Velvet Kek Miksi",
+            "miktar": "Toptan",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Vizyon Cookie Miksi Kakaolu",
+            "miktar": "10 kg",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Cookie Miksi Vanilyalı",
+            "miktar": "10 kg",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Kakaolu Pandispanya PRM",
+            "miktar": "10 kg",
+            "aciklama": "Yüksek hacimli ve esnek dilimlenebilir profesyonel pandispanya miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miks Meyveli",
+            "miktar": "10 kg",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Black Velvet",
+            "miktar": "Toptan",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Dark Brown",
+            "miktar": "Toptan",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Green Velvet",
+            "miktar": "Toptan",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Karamelize Bisküvili",
+            "miktar": "Toptan",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Orange Velvet",
+            "miktar": "Toptan",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Purple Velvet",
+            "miktar": "Toptan",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Red Velvet",
+            "miktar": "10 kg",
+            "aciklama": "Canlı renkli ve kadifemsi dokulu özel konsept kek miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Sade",
+            "miktar": "10 kg",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Kek Miksi Çikolatalı",
+            "miktar": "Toptan",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Pandispanya Sade PRM",
+            "miktar": "10 kg",
+            "aciklama": "Yüksek hacimli ve esnek dilimlenebilir profesyonel pandispanya miksi."
+          },
+          {
+            "urun": "Vizyon Sufle Miksi Kakaolu",
+            "miktar": "Toptan",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Vizyon Islak Kek Miksi",
+            "miktar": "Toptan",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Zeelandia Kek Miksi Brownie Burdenno",
+            "miktar": "10 kg",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          },
+          {
+            "urun": "Zeelandia Kek Miksi Sade Burdenno",
+            "miktar": "10 kg",
+            "aciklama": "Profesyonel pastane ve imalathaneler için standart kek/kurabiye miksi."
+          }
+        ]
+      },
+      {
+        "slug": "kaplama-soslari-joleler",
+        "title": "Kaplama Sosları - Jöleler",
+        "img": "img/urunler/kaplama-soslari-joleler.jpg",
+        "urunler": [
+          {
+            "urun": "Dekojel Sade Sıcak Pasta Jeli",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "FO Frambuaz Aromalı Pasta Jeli",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Limpo Frambuazlı Jöle",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Ovalette Bitter Ganaj",
+            "miktar": "1,5 kg",
+            "aciklama": "Sıvama, dolgu ve akıtma uygulamalarına hazır pürüzsüz ganaj."
+          },
+          {
+            "urun": "Ovalette Fildişi Ganaj",
+            "miktar": "1,5 kg",
+            "aciklama": "Sıvama, dolgu ve akıtma uygulamalarına hazır pürüzsüz ganaj."
+          },
+          {
+            "urun": "Ovalette Fildişi Jöle",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Ovalette Frambuaz Ganaj",
+            "miktar": "1,5 kg",
+            "aciklama": "Sıvama, dolgu ve akıtma uygulamalarına hazır pürüzsüz ganaj."
+          },
+          {
+            "urun": "Pate's Bitter Ganaj Sos",
+            "miktar": "Toptan",
+            "aciklama": "Sıvama, dolgu ve akıtma uygulamalarına hazır pürüzsüz ganaj."
+          },
+          {
+            "urun": "Repo Frambuaz Jöle",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Repo Çikolatalı Jöle",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Chococover Antep Fıstıklı",
+            "miktar": "6 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Chococover Bitter",
+            "miktar": "6 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Chococover Fildişi",
+            "miktar": "6 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Chococover Karamel",
+            "miktar": "6 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Decocover Pasta Sosu Frambuaz Aromalı",
+            "miktar": "6 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Easy Jel Beyaz EU",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Easy Jel Frambuaz",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Easy Jel Karamel",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Easy Jel Sade",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Easy Jel Çikolata",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Easy Jel Çilek",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Jel Frambuaz",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Jel Yaban Mersini",
+            "miktar": "Toptan",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Jel Çikolata",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Profiterol Sos Çikolatalı",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Select Crunchcover Biscuits",
+            "miktar": "Toptan",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Select Crunchycover Mocha Parçalı",
+            "miktar": "Toptan",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Sıcak Jel Sade",
+            "miktar": "Toptan",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          },
+          {
+            "urun": "Vizyon Trileçe Sos Karamel",
+            "miktar": "7 kg",
+            "aciklama": "Parlak vitrin görünümü sağlayan pasta kaplama sosu veya jölesi."
+          }
+        ]
+      },
+      {
+        "slug": "dolgu-cesitleri",
+        "title": "Dolgu Çeşitleri",
+        "img": "img/urunler/dolgu-cesitleri.jpg",
+        "urunler": [
+          {
+            "urun": "Doğaltat Tarçınlı Elma Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "FO Premium Mango Meyveli Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "FO Şeftali Taneli Sos",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Furisan Dolgu Tarçınlı Elma",
+            "miktar": "5 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Furisan Elma Marmeladı (Püreli Dolgu)",
+            "miktar": "7 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Furisan Kayısı Püreli Dolgu",
+            "miktar": "7 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Ovalette Balkabağı Aromalı Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Ovalette Elma Parçacıklı Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Ovalette Limonlu Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Ovalette Portakallı Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Ovalette Toffee Sütlü Karamelli Dolgu",
+            "miktar": "7 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Ovalette Yaban Mersin Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Dolgu Kreması Karamelli",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Dolgu Kreması Limonlu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Dolgu Kreması Portakal",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Dolgu Kreması Vanilyalı",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Dolgu Kreması Vişneli",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Dolgu Kreması Çilekli",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Pastacılık Dolgusu Frambuazlı",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Pastacılık Dolgusu İncirli",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Pastacılık Dolgusu Orman Meyveli",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Pastacılık Dolgusu Portakallı",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Pastacılık Dolgusu Vişneli",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          },
+          {
+            "urun": "Vizyon Select Çarkıfelek Meyveli & Mangolu Dolgu",
+            "miktar": "6 kg",
+            "aciklama": "Pasta ve tatlı ara katları için kullanıma hazır pastacılık dolgusu."
+          }
+        ]
+      },
+      {
+        "slug": "krem-santi-pastacilik-kremasi",
+        "title": "Krem Şanti - Pastacılık Kreması",
+        "img": "img/urunler/krem-santi-pastacilik-kremasi.jpg",
+        "urunler": [
+          {
+            "urun": "Bianca Şekersiz Şanti",
+            "miktar": "1 lt x 12",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "FO Krem Patiseri",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Hoplà Sprey Şanti",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Hoplà Şekerli Sıvı Krem Şanti",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Hoplà Şekersiz Sıvı Krem Şanti",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Muuky Şanti Şekerli",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Ovalette Krem Patiseri",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Ovalette Toz Şanti",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Samara Sprey Şanti",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Sudem Krem Patiseri",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vala Krema",
+            "miktar": "10 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vala Pastacılık",
+            "miktar": "10 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vizyon Krem Patiseri",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vizyon Pastacılık Kreması Toz Karışımı Pişmeli",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vizyon Ricca Sıvı Krem Şanti",
+            "miktar": "1 lt",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vizyon Sıvı Krem Şanti Perla",
+            "miktar": "1 lt",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Vizyon Vanilyalı Hazır Pastacılık Kreması",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Whippak Şanti",
+            "miktar": "1 lt",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Şantimiks Ecocook Krem Şanti Şekersiz",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          },
+          {
+            "urun": "Şantimiks Krem Şanti",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek hacimli ve formunu koruyan pastacılık kreması / şanti."
+          }
+        ]
+      },
+      {
+        "slug": "seker-hamurlari",
+        "title": "Şeker Hamurları",
+        "img": "img/urunler/seker-hamurlari.jpg",
+        "urunler": [
+          {
+            "urun": "Dr. Paste Şeker Hamuru Yeşil",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Açık Mavi",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Açık Pembe",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Beyaz",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Bordo",
+            "miktar": "1 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Gri",
+            "miktar": "1 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Kahverengi",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Kırmızı",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Lacivert",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Mavi",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Mor",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Pembe",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Sarı",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Siyah",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Ten Rengi",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Turuncu",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          },
+          {
+            "urun": "Şeker & Sugar Şeker Hamuru Yeşil",
+            "miktar": "2,5 kg",
+            "aciklama": "Esnek, kolay açılan butik pasta kaplama ve modelleme şeker hamuru."
+          }
+        ]
+      },
+      {
+        "slug": "topping-soslar",
+        "title": "Topping Soslar",
+        "img": "img/urunler/topping-soslar.jpg",
+        "urunler": [
+          {
+            "urun": "Ovalette Muz Aromalı Sos Meyve Özü",
+            "miktar": "1 kg",
+            "aciklama": "Pasta, dondurma ve tatlı sunumları için akışkan topping sos."
+          },
+          {
+            "urun": "Vizyon Topping Sos Beyaz Çikolata",
+            "miktar": "Toptan",
+            "aciklama": "Pasta, dondurma ve tatlı sunumları için akışkan topping sos."
+          },
+          {
+            "urun": "Vizyon Topping Sos Frambuaz",
+            "miktar": "Toptan",
+            "aciklama": "Pasta, dondurma ve tatlı sunumları için akışkan topping sos."
+          },
+          {
+            "urun": "Vizyon Topping Sos Karamel",
+            "miktar": "Toptan",
+            "aciklama": "Pasta, dondurma ve tatlı sunumları için akışkan topping sos."
+          },
+          {
+            "urun": "Vizyon Topping Sos Çikolata",
+            "miktar": "Toptan",
+            "aciklama": "Pasta, dondurma ve tatlı sunumları için akışkan topping sos."
+          },
+          {
+            "urun": "Vizyon Topping Sos Çilek",
+            "miktar": "Toptan",
+            "aciklama": "Pasta, dondurma ve tatlı sunumları için akışkan topping sos."
+          }
+        ]
+      },
+      {
+        "slug": "ozel-pastacilik-cesitleri",
+        "title": "Özel Pastacılık Çeşitleri",
+        "img": "img/urunler/ozel-pastacilik-cesitleri.jpg",
+        "urunler": [
+          {
+            "urun": "FO Trileçe Toz Kek Karışımı",
+            "miktar": "10 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Hazır Makaron Paket",
+            "miktar": "6 adet",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Jelpo Pelteleştirici",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Kedi Dili Savoiardi",
+            "miktar": "200 gr",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Korinitta Toz Jelatin 240 Bloom",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Antep Fıstıklı Pastacılık Karışımı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Frambuazlı Pastacılık Karışımı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Fındıklı Pastacılık Karışımı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Kahveli Pastacılık Karışımı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Pasta Katkı Maddesi",
+            "miktar": "5 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Portakallı Pastacılık Karışımı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Ovalette Çilekli Pastacılık Karışımı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Toz Jelatin 240 Bloom",
+            "miktar": "2 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Easy Şarlot Tozu Çikolata Aromalı",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Konsantre Pastacılık Karışımı Antep Fıstığı",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Konsantre Pastacılık Karışımı Frambuaz",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Konsantre Pastacılık Karışımı Karamel",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Konsantre Pastacılık Karışımı Portakal",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Konsantre Pastacılık Karışımı Çilek",
+            "miktar": "1 kg",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Krem Brule Toz Karışımı",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Krem Karamel",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Panna Cotta Toz Karışımı",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Pelteleştirici",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          },
+          {
+            "urun": "Vizyon Soğuk Cheesecake Toz Karışımı",
+            "miktar": "Toptan",
+            "aciklama": "Fırın gerektirmeyen, pratik ve pürüzsüz soğuk cheesecake toz karışımı."
+          },
+          {
+            "urun": "Vizyon Trileçe Miksi",
+            "miktar": "Toptan",
+            "aciklama": "Özel tatlı ve pasta reçeteleri için profesyonel toz karışım veya yardımcı."
+          }
+        ]
+      },
+      {
+        "slug": "kokteyl-suruplari",
+        "title": "Kokteyl ve Kahve Şurupları",
+        "img": "img/urunler/kokteyl-suruplari.jpg",
+        "urunler": [
+          {
+            "urun": "FO Akçaağaç Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Beyaz Çikolata Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Esmer Şeker Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Hindistan Cevizi Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Karamel Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Karpuz Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Mango Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Misket Limonu Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Nane Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Nane Ve Limon Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Nane Ve Misket Limonu Aromalı Kokteyl Şurubu (Cool Lime)",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Nar Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Portakal Ve Mango Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Vanilya Aromalı Kokteyl Şurubu (Şekerli)",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Yaban Mersini Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Yaban Mersini Ve Liçi Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Çikolata Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          },
+          {
+            "urun": "FO Çilek Aromalı Kokteyl Şurubu",
+            "miktar": "70 cl",
+            "aciklama": "Kafe, pastane ve içecek sunumları için aromalı şurup."
+          }
+        ]
+      },
+      {
+        "slug": "yardimci-hammaddeler",
+        "title": "Yardımcı Hammaddeler & Temel Gıda",
+        "img": "img/urunler/cat-pastacilik-urunleri.jpg",
+        "urunler": [
+          {
+            "urun": "Alba Yağ",
+            "miktar": "10 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Anason",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Balkan Yarım Yağlı Süt",
+            "miktar": "1 lt",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Acı Pul Biber",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Karabiber Toz",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Kekik",
+            "miktar": "250 gr",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Kimyon",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Köri",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Nane",
+            "miktar": "400 gr",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Tatlı Toz Biber",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Binot Vanilya",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Biryağ Ayçiçek Yağı",
+            "miktar": "18 lt",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Biskin Krema Yağ",
+            "miktar": "10 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Erimeyen Pudra Şekeri",
+            "miktar": "Toptan",
+            "aciklama": "Nemli ve soğuk pastalarda erimeden beyaz kalan dekor pudra şekeri."
+          },
+          {
+            "urun": "Esmer Şeker",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Glikoz",
+            "miktar": "25 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Haşhaş Beyaz",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "İrmik",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Karbonat",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Korinitta Diamond Vanilin",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Korinitta Tava Spreyi",
+            "miktar": "600 ml",
+            "aciklama": "Kalıp ve tepsilerde yapışmayı önleyen pratik gıda ayırıcı sprey yağ."
+          },
+          {
+            "urun": "Leblebi Tozu",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Limon Tuzu",
+            "miktar": "2 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Mahlep Toz Ekstra",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Mavi Haşhaş",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Milton Tava Sprey",
+            "miktar": "600 ml",
+            "aciklama": "Kalıp ve tepsilerde yapışmayı önleyen pratik gıda ayırıcı sprey yağ."
+          },
+          {
+            "urun": "Mısır Nişastası",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Nescafe Gold",
+            "miktar": "600 gr",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Nescafe Gold",
+            "miktar": "900 gr",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Nestle Coffee Mate",
+            "miktar": "2 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Nişkoz Şerbet Hüner",
+            "miktar": "25 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "NTY Yağ",
+            "miktar": "20 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "OVA Fırın Tuzu",
+            "miktar": "10 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Ovalette Kabartma Tozu",
+            "miktar": "2 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Ovalette Şekerli Vanilin",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Ovalezz Kavrulmuş Mor Soğan",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Pastalık Susam Ayvansaray",
+            "miktar": "10 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Pudra Şekeri",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Sprey Tava Yağ",
+            "miktar": "600 ml",
+            "aciklama": "Kalıp ve tepsilerde yapışmayı önleyen pratik gıda ayırıcı sprey yağ."
+          },
+          {
+            "urun": "Susam Simitlik Özburak",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Süt Tozu",
+            "miktar": "1,5 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Tahin Ayvansaray",
+            "miktar": "5 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Tarçın Toz Extra",
+            "miktar": "1 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Teksüt Yarım Yağlı",
+            "miktar": "1 lt",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Tuz (Sofra)",
+            "miktar": "18 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Vizyon Hamur Kabartma Tozu",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Zeelandia Mont Blanc (Erimeyen Pudra Şekeri)",
+            "miktar": "12,5 kg",
+            "aciklama": "Nemli ve soğuk pastalarda erimeden beyaz kalan dekor pudra şekeri."
+          },
+          {
+            "urun": "Zeytin Ezmesi",
+            "miktar": "5 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Çörekotu",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Özburak Tahin",
+            "miktar": "5 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          },
+          {
+            "urun": "Üzüm Pekmezi",
+            "miktar": "5 kg",
+            "aciklama": "İmalathane üretimi için temel pastacılık ve gıda hammaddesi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cikolata-urunleri",
+    "title": "Çikolata Ürünleri",
+    "short": "Kuvertür, pul & damla çikolata, pralin, kakao, kokolin, soslar",
+    "desc": "Kuvertür çeşitleri, pul ve damla çikolatalar, mat fıstık pikola, pralin, toz kakao, konfiseri kokolin, waffle sos ve özel dolgular.",
+    "img": "img/urunler/cat-cikolata-urunleri.jpg",
+    "items": [
+      {
+        "slug": "kuvertur-cesitleri",
+        "title": "Kuvertür Çeşitleri",
+        "img": "img/urunler/kuvertur-cesitleri.jpg",
+        "urunler": [
+          {
+            "urun": "Altınmarka Kakao Yağı",
+            "miktar": "25 kg",
+            "aciklama": "Çikolata inceltme, kadife sprey ve kuvertür reçeteleri için saf kakao yağı."
+          },
+          {
+            "urun": "Callebaut Beyaz Kuvertür",
+            "miktar": "5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Elit Beyaz Kuvertür Ekstra",
+            "miktar": "2,5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Elit Bitter Kuvertür Ekstra",
+            "miktar": "2,5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Elit Frambuaz Kuvertür Ekstra",
+            "miktar": "2,5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Elit Sütlü Kuvertür Ekstra",
+            "miktar": "2,5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Kakao Yağı",
+            "miktar": "Toptan",
+            "aciklama": "Çikolata inceltme, kadife sprey ve kuvertür reçeteleri için saf kakao yağı."
+          },
+          {
+            "urun": "Vizyon Select Bitter Kuvertür (%50)",
+            "miktar": "2,5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Vizyon Select Bitter Kuvertür (%55)",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Vizyon Select Kuvertür Beyaz Çikolata",
+            "miktar": "2,5 kg",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Vizyon Select Kuvertür Sütlü %36",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          },
+          {
+            "urun": "Vizyon Select Sütlü Kuvertür (%33)",
+            "miktar": "Toptan",
+            "aciklama": "Yüksek akışkanlıklı, gerçek kakao yağlı profesyonel kuvertür çikolata."
+          }
+        ]
+      },
+      {
+        "slug": "pul-cikolata-cesitleri",
+        "title": "Pul Çikolata Çeşitleri",
+        "img": "img/urunler/pul-cikolata-cesitleri.jpg",
+        "urunler": [
+          {
+            "urun": "ALT247 Altınmarka Sütlü Pul Çikolata",
+            "miktar": "5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "ALT643 Altınmarka Çilekli Mini Para Çikolata",
+            "miktar": "2,5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Altınmarka ALT558 Bitter Pul Çikolata",
+            "miktar": "5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Altınmarka Beyaz Pul Çikolata",
+            "miktar": "5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Beyaz Drop Çikolata W2",
+            "miktar": "10 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Bitter Drop Çikolata",
+            "miktar": "10 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Beyaz Çikolata",
+            "miktar": "1 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Beyaz Çikolata",
+            "miktar": "2,5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Bitter Çikolata",
+            "miktar": "1 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Bitter Çikolata",
+            "miktar": "2,5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Karamel Çikolata",
+            "miktar": "2,5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Sütlü Çikolata",
+            "miktar": "1 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Drop Sütlü Çikolata",
+            "miktar": "2,5 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Callebaut Sütlü Drop Çikolata (823)",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Chocovic Bitter Pul Çikolata (%47)",
+            "miktar": "10 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Chocovic Sütlü Pul Çikolata",
+            "miktar": "10 kg",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Elit Bitter Pul Çikolata Ekstra",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Vizyon Select Bitter Pul Çikolata %50",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Vizyon Select Bitter Pul Çikolata %55",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Vizyon Select Pul Kokolin Sütlü",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Vizyon Select Pul Çikolata Beyaz",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Vizyon Select Pul Çikolata Sütlü %33",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          },
+          {
+            "urun": "Vizyon Select Sütlü Pul Çikolata %36",
+            "miktar": "Toptan",
+            "aciklama": "Kolay eriyen, temperleme ve ganaj yapımına uygun pul/drop çikolata."
+          }
+        ]
+      },
+      {
+        "slug": "mat-fistik-pikola",
+        "title": "Mat Fıstık - Pikola",
+        "img": "img/urunler/mat-fistik-pikola.jpg",
+        "urunler": [
+          {
+            "urun": "Alba Altın Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Alba Bitter Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Alba Fildişi Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Alba Frambuaz Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Alba Gümüş Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Alba Sedef Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Alba Sütlü Pirinç Patlağı",
+            "miktar": "1000 gr",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Frambuaz Pirinç Patlağı 2-3 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Pirinç Patlağı Bitter PRM",
+            "miktar": "1,750 kg",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Pirinç Patlağı Fildişi PRM",
+            "miktar": "1,750 kg",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Pirinç Patlağı Frambuazlı PRM",
+            "miktar": "1,750 kg",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Pirinç Patlağı Sütlü PRM",
+            "miktar": "1,750 kg",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Sütlü Mat Fıstık Draje",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          },
+          {
+            "urun": "Sütlü Mat Fıstık Draje Premium",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve içi için çıtır çikolata kaplı pirinç patlağı / draje."
+          }
+        ]
+      },
+      {
+        "slug": "damla-parca-cikolata",
+        "title": "Damla - Parça Çikolata",
+        "img": "img/urunler/damla-parca-cikolata.jpg",
+        "urunler": [
+          {
+            "urun": "Alba Bitter Damla Çikolata Kokolin",
+            "miktar": "1000 gr",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Alba Bitter Parça Çikolata Kokolin",
+            "miktar": "1000 gr",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Alba Frambuaz Damla Kokolin",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Alba Sütlü Damla Çikolata Kokolin",
+            "miktar": "1000 gr",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Altınmarka Beyaz Damla Kokolin",
+            "miktar": "1 kg",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Altınmarka Bitter Kırıntı Çikolata 1-3 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Altınmarka Sütlü Damla Kokolin",
+            "miktar": "1 kg",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Altınmarka Sütlü Damla Kokolin",
+            "miktar": "5 kg",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Altınmarka Sütlü Parça Çikolata 5-7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Efes Eko Bitter Parça (2-4 mm) Parlak",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Vizyon Select Damla Kokolin Bitter New",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Vizyon Select Damla Kokolin Sütlü",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Vizyon Select Ekstra Parça Çikolata Sütlü 4-7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Vizyon Select Parça Kokolin Bitter 2-4 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Vizyon Select Sütlü Parça Kokolin 4-7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          },
+          {
+            "urun": "Vizyon Select Sütlü Parça Kokolin 4-7 mm New",
+            "miktar": "Toptan",
+            "aciklama": "Pişmeye ve soğuk kullanıma uygun damla veya parça çikolata."
+          }
+        ]
+      },
+      {
+        "slug": "pralin-cesitleri",
+        "title": "Pralin Çeşitleri",
+        "img": "img/urunler/pralin-cesitleri.jpg",
+        "urunler": [
+          {
+            "urun": "Cake's City Bakestable Pralin",
+            "miktar": "10 kg",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Cake's City Fildişi Pralin",
+            "miktar": "10 kg",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Cake's City Fındık Pralin",
+            "miktar": "10 kg",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Callei Kakaolu Fındık Kreması",
+            "miktar": "10 kg",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Nutella",
+            "miktar": "1 kg",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Pate's Kakaolu Fındık Kreması (Isıya Dayanıklı)",
+            "miktar": "Toptan",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Pate's Tahinli Pralin",
+            "miktar": "10 kg",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Vizyon Select Bakestable Pralin",
+            "miktar": "Toptan",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Vizyon Select Bakestable Pralin Sütlü",
+            "miktar": "Toptan",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Vizyon Select Easy Pralin",
+            "miktar": "Toptan",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Vizyon Select Pralin Ekstra",
+            "miktar": "Toptan",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          },
+          {
+            "urun": "Ülker Pralin",
+            "miktar": "Toptan",
+            "aciklama": "Yoğun fındıklı, sürülebilir ve dolguya uygun pastacılık pralini."
+          }
+        ]
+      },
+      {
+        "slug": "toz-kakao",
+        "title": "Toz Kakao",
+        "img": "img/urunler/toz-kakao.jpg",
+        "urunler": [
+          {
+            "urun": "Altınmarka Toz Kakao",
+            "miktar": "Toptan",
+            "aciklama": "Kek, krema ve serpme süsleme için yoğun aromalı kakao tozu."
+          },
+          {
+            "urun": "Callebaut Extra Brute Toz Kakao (%100)",
+            "miktar": "5 kg",
+            "aciklama": "Kek, krema ve serpme süsleme için yoğun aromalı kakao tozu."
+          },
+          {
+            "urun": "Efes Sütlü Toz Çikolata Eko",
+            "miktar": "Toptan",
+            "aciklama": "Kek, krema ve serpme süsleme için yoğun aromalı kakao tozu."
+          },
+          {
+            "urun": "Toz Kakao",
+            "miktar": "Toptan",
+            "aciklama": "Kek, krema ve serpme süsleme için yoğun aromalı kakao tozu."
+          },
+          {
+            "urun": "Vizyon Select Kakao Tozu",
+            "miktar": "1 kg",
+            "aciklama": "Kek, krema ve serpme süsleme için yoğun aromalı kakao tozu."
+          }
+        ]
+      },
+      {
+        "slug": "konfiseri-kokolin",
+        "title": "Konfiseri Kokolin",
+        "img": "img/urunler/konfiseri-kokolin.jpg",
+        "urunler": [
+          {
+            "urun": "Ovalette Bitter Konfiseri",
+            "miktar": "2,5 kg",
+            "aciklama": "Temperleme gerektirmeyen, pratik ve parlak kaplama kokolini."
+          },
+          {
+            "urun": "Ovalette Frambuaz Konfiseri",
+            "miktar": "2,5 kg",
+            "aciklama": "Temperleme gerektirmeyen, pratik ve parlak kaplama kokolini."
+          },
+          {
+            "urun": "Ovalette Frambuaz Konfiseri Eko",
+            "miktar": "2,5 kg",
+            "aciklama": "Temperleme gerektirmeyen, pratik ve parlak kaplama kokolini."
+          },
+          {
+            "urun": "Vizyon Select Pastalık Kokolin Beyaz New",
+            "miktar": "2,5 kg",
+            "aciklama": "Temperleme gerektirmeyen, pratik ve parlak kaplama kokolini."
+          },
+          {
+            "urun": "Vizyon Select Pastalık Kokolin Bitter New",
+            "miktar": "2,5 kg",
+            "aciklama": "Temperleme gerektirmeyen, pratik ve parlak kaplama kokolini."
+          },
+          {
+            "urun": "Vizyon Select Pastalık Kokolin Sütlü New",
+            "miktar": "Toptan",
+            "aciklama": "Temperleme gerektirmeyen, pratik ve parlak kaplama kokolini."
+          }
+        ]
+      },
+      {
+        "slug": "waffle-sos",
+        "title": "Waffle Sos",
+        "img": "img/urunler/waffle-sos.jpg",
+        "urunler": [
+          {
+            "urun": "Callei Extra Beyaz Waffle / Beyaz Krema",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Extra Bitter Waffle / Kakaolu Krema",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Extra Bueno (Sütlü Fındıklı) Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Extra Sütlü Waffle / Sütlü Krema",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Antep Fıstık",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Bitter",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Bubble Gum",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Frambuaz",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Karamel",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Karamelize Bisküvi (Lotus)",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Sütlü",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Callei Waffle, Krep & Pankek Sos Çilek",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Antep Fıstık Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Beyaz Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Bitter Waffle Kakaolu Krema",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Karamel Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Milkella Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Muzlu Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Drou Sütlü Waffle & Krep Sos",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Vizyon Select Chocodeli Sos Beyaz Çikolatalı",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Vizyon Select Chocodeli Sos Bitter",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Vizyon Select Waffle Sos Beyaz",
+            "miktar": "10 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Vizyon Select Waffle Sos Beyaz",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Vizyon Select Waffle Sos Bitter",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          },
+          {
+            "urun": "Vizyon Select Waffle Sos Sütlü",
+            "miktar": "1 kg",
+            "aciklama": "Waffle, krep, pankek ve pasta süslemeleri için akışkan sos."
+          }
+        ]
+      },
+      {
+        "slug": "special-cikolata-dolgu",
+        "title": "Special Çikolata Dolgu",
+        "img": "img/urunler/special-cikolata-dolgu.jpg",
+        "urunler": [
+          {
+            "urun": "Ovalette Çikolatalı Dolgu Kreması",
+            "miktar": "6 kg",
+            "aciklama": "Premium pasta ve tatlı dolguları için özel çikolatalı/çıtır krema."
+          },
+          {
+            "urun": "Vizyon Select Antep Fıstıklı Kadayıflı Krema",
+            "miktar": "6 kg",
+            "aciklama": "Dubai çikolatası ve çıtır fıstıklı pastalar için kadayıflı Antep fıstığı kreması."
+          },
+          {
+            "urun": "Vizyon Select Crunchy Cream Gofret Parç.",
+            "miktar": "6 kg",
+            "aciklama": "Premium pasta ve tatlı dolguları için özel çikolatalı/çıtır krema."
+          },
+          {
+            "urun": "Vizyon Select Karamelize Bisküvi Kreması",
+            "miktar": "6 kg",
+            "aciklama": "Premium pasta ve tatlı dolguları için özel çikolatalı/çıtır krema."
+          }
+        ]
+      },
+      {
+        "slug": "lokum-dolgu-cesitleri",
+        "title": "Lokum Dolgu Çeşitleri",
+        "img": "img/urunler/lokum-dolgu-cesitleri.jpg",
+        "urunler": []
+      }
+    ]
+  },
+  {
+    "slug": "un-ekmek-gelistiriciler",
+    "title": "Un - Ekmek Geliştiriciler",
+    "short": "Ekmek miksleri, hamur, kruvasan, pizza & tortilla geliştiriciler",
+    "desc": "Ekmek miksleri, premium miksler, ekmek, sandviç, kruvasan, pizza, donuk hamur ve tortilla geliştiricileri, malt unu, gluten ve yardımcı ürünler.",
+    "img": "img/urunler/cat-un-ekmek-gelistiriciler.jpg",
+    "items": [
+      {
+        "slug": "ekmek-miksleri",
+        "title": "Ekmek Miksleri",
+        "img": "img/urunler/ekmek-miksleri.jpg",
+        "urunler": [
+          {
+            "urun": "OVA 1 Un",
+            "miktar": "25 kg",
+            "aciklama": "Fırın ve unlu mamul imalathaneleri için kaliteli un / ekmek miksi."
+          }
+        ]
+      },
+      {
+        "slug": "premium-ekmek-miksleri",
+        "title": "Premium Ekmek Miksleri",
+        "img": "img/urunler/premium-ekmek-miksleri.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "ekmek-gelistiricileri",
+        "title": "Ekmek Geliştiricileri",
+        "img": "img/urunler/ekmek-gelistiricileri.jpg",
+        "urunler": [
+          {
+            "urun": "Vizyon Poğaça-Açma-Simit İçin Enzim Karışımı",
+            "miktar": "3,5 kg",
+            "aciklama": "Hamur hacmini ve raf ömrünü artıran ekmek / unlu mamul geliştirici."
+          },
+          {
+            "urun": "Vizyon Rio Exper P100 Ekmek Geliştirici",
+            "miktar": "Toptan",
+            "aciklama": "Hamur hacmini ve raf ömrünü artıran ekmek / unlu mamul geliştirici."
+          }
+        ]
+      },
+      {
+        "slug": "sand-hambur-ekmek-gelistiriciler",
+        "title": "Sand-Hambur Ekmek Geliştiriciler",
+        "img": "img/urunler/sand-hambur-ekmek-gelistiriciler.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "kruvasan-gelistirici",
+        "title": "Kruvasan Geliştirici",
+        "img": "img/urunler/kruvasan-gelistirici.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "pizza-gelistirici",
+        "title": "Pizza Geliştirici",
+        "img": "img/urunler/pizza-gelistirici.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "donuk-hamur-gelistirici",
+        "title": "Donuk Hamur Geliştirici",
+        "img": "img/urunler/donuk-hamur-gelistirici.jpg",
+        "urunler": [
+          {
+            "urun": "Vizyon 4000D Dondurulmuş Hamur Geliştirici",
+            "miktar": "20 kg",
+            "aciklama": "Donuk hamur stabilitesi sağlayan profesyonel hamur geliştirici."
+          }
+        ]
+      },
+      {
+        "slug": "tortilla-gelistirici",
+        "title": "Tortilla Geliştirici",
+        "img": "img/urunler/tortilla-gelistirici.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "malt-unu",
+        "title": "Malt Unu",
+        "img": "img/urunler/malt-unu.jpg",
+        "urunler": [
+          {
+            "urun": "Vizyon Malt Unu",
+            "miktar": "Toptan",
+            "aciklama": "Ekmek ve unlu mamullerde kabuk rengi ve aroma sağlayan malt unu."
+          }
+        ]
+      },
+      {
+        "slug": "gluten",
+        "title": "Gluten",
+        "img": "img/urunler/gluten.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "kalsiyum-propiyonat",
+        "title": "Kalsiyum Propiyonat",
+        "img": "img/urunler/kalsiyum-propiyonat.jpg",
+        "urunler": []
+      },
+      {
+        "slug": "topping",
+        "title": "Topping",
+        "img": "img/urunler/topping.jpg",
+        "urunler": [
+          {
+            "urun": "Vizyon Simit Kaplama Sosu",
+            "miktar": "Toptan",
+            "aciklama": "Unlu mamul ve fırın ürünleri için üst kaplama / tahıl malzemesi."
+          },
+          {
+            "urun": "Vizyon Topping",
+            "miktar": "5 kg",
+            "aciklama": "Unlu mamul ve fırın ürünleri için üst kaplama / tahıl malzemesi."
+          },
+          {
+            "urun": "Vizyon Yulaf Ezmesi",
+            "miktar": "5 kg",
+            "aciklama": "Unlu mamul ve fırın ürünleri için üst kaplama / tahıl malzemesi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "kuruyemis",
+    "title": "Kuruyemiş",
+    "short": "Fındık, Antep fıstığı, badem, ceviz, kuru üzüm, Hindistan cevizi",
+    "desc": "Pastacılık ve unlu mamuller için seçkin fındık, Antep fıstığı, badem, kuru üzüm, Hindistan cevizi, yer fıstığı ve ay çekirdek içi.",
+    "img": "img/urunler/cat-kuruyemis.jpg",
+    "items": [
+      {
+        "slug": "findik",
+        "title": "Fındık",
+        "img": "img/urunler/findik.jpg",
+        "urunler": [
+          {
+            "urun": "File Fındık",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık ve çikolata üretimi için seçkin fındık çeşidi."
+          },
+          {
+            "urun": "Fındık İçi",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık ve çikolata üretimi için seçkin fındık çeşidi."
+          },
+          {
+            "urun": "Pirinç Fındık İçi",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık ve çikolata üretimi için seçkin fındık çeşidi."
+          },
+          {
+            "urun": "Pirinç Fındık Kavrulmuş",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık ve çikolata üretimi için seçkin fındık çeşidi."
+          },
+          {
+            "urun": "Toz Fındık - Gire",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık ve çikolata üretimi için seçkin fındık çeşidi."
+          }
+        ]
+      },
+      {
+        "slug": "antep-fistigi",
+        "title": "Antep Fıstığı",
+        "img": "img/urunler/antep-fistigi.jpg",
+        "urunler": [
+          {
+            "urun": "Antep Fıstık File",
+            "miktar": "Toptan",
+            "aciklama": "Pasta içi, krema ve üst süsleme için kaliteli Antep fıstığı."
+          },
+          {
+            "urun": "Antep Fıstık Kırmızı İç",
+            "miktar": "Toptan",
+            "aciklama": "Pasta içi, krema ve üst süsleme için kaliteli Antep fıstığı."
+          },
+          {
+            "urun": "Antep Fıstık Pirinç",
+            "miktar": "Toptan",
+            "aciklama": "Pasta içi, krema ve üst süsleme için kaliteli Antep fıstığı."
+          },
+          {
+            "urun": "Toz Antep Fıstık",
+            "miktar": "Toptan",
+            "aciklama": "Pasta içi, krema ve üst süsleme için kaliteli Antep fıstığı."
+          }
+        ]
+      },
+      {
+        "slug": "badem",
+        "title": "Badem",
+        "img": "img/urunler/badem.jpg",
+        "urunler": [
+          {
+            "urun": "Badem İçi",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık, makaron ve dekorasyon için seçkin badem ürünü."
+          },
+          {
+            "urun": "Badem İçi File",
+            "miktar": "1 kg",
+            "aciklama": "Pastacılık, makaron ve dekorasyon için seçkin badem ürünü."
+          },
+          {
+            "urun": "Badem Toz",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık, makaron ve dekorasyon için seçkin badem ürünü."
+          },
+          {
+            "urun": "Beyaz Badem",
+            "miktar": "1 kg",
+            "aciklama": "Pastacılık, makaron ve dekorasyon için seçkin badem ürünü."
+          },
+          {
+            "urun": "Kürdan Badem",
+            "miktar": "Toptan",
+            "aciklama": "Pastacılık, makaron ve dekorasyon için seçkin badem ürünü."
+          }
+        ]
+      },
+      {
+        "slug": "kuru-uzum",
+        "title": "Kuru Üzüm",
+        "img": "img/urunler/kuru-uzum.jpg",
+        "urunler": [
+          {
+            "urun": "Kuru Üzüm",
+            "miktar": "Toptan",
+            "aciklama": "Kek ve unlu mamul reçeteleri için temizlenmiş kuru üzüm."
+          },
+          {
+            "urun": "Kuş Üzümü",
+            "miktar": "Toptan",
+            "aciklama": "Kek ve unlu mamul reçeteleri için temizlenmiş kuru üzüm."
+          }
+        ]
+      },
+      {
+        "slug": "hindistan-cevizi",
+        "title": "Hindistan Cevizi",
+        "img": "img/urunler/hindistan-cevizi.jpg",
+        "urunler": [
+          {
+            "urun": "Hindistan Cevizi Yağlı",
+            "miktar": "Toptan",
+            "aciklama": "Pasta, kurabiye ve sütlü tatlılar için yüksek yağlı Hindistan cevizi."
+          }
+        ]
+      },
+      {
+        "slug": "yer-fistigi",
+        "title": "Yer Fıstığı",
+        "img": "img/urunler/yer-fistigi.jpg",
+        "urunler": [
+          {
+            "urun": "Yer Fıstık File",
+            "miktar": "1 kg",
+            "aciklama": "Krokan, pasta ve tatlı üretimi için kavrulmuş/işlenmiş yer fıstığı."
+          },
+          {
+            "urun": "Yer Fıstık Pirinç",
+            "miktar": "Toptan",
+            "aciklama": "Krokan, pasta ve tatlı üretimi için kavrulmuş/işlenmiş yer fıstığı."
+          },
+          {
+            "urun": "Yer Fıstık Toz",
+            "miktar": "Toptan",
+            "aciklama": "Krokan, pasta ve tatlı üretimi için kavrulmuş/işlenmiş yer fıstığı."
+          },
+          {
+            "urun": "Yer Fıstığı Bütün Kavrulmuş",
+            "miktar": "Toptan",
+            "aciklama": "Krokan, pasta ve tatlı üretimi için kavrulmuş/işlenmiş yer fıstığı."
+          },
+          {
+            "urun": "Yer Fıstığı Pirinç Kavrulmuş",
+            "miktar": "Toptan",
+            "aciklama": "Krokan, pasta ve tatlı üretimi için kavrulmuş/işlenmiş yer fıstığı."
+          }
+        ]
+      },
+      {
+        "slug": "ay-cekirdek-ici",
+        "title": "Ay Çekirdek İçi",
+        "img": "img/urunler/ay-cekirdek-ici.jpg",
+        "urunler": [
+          {
+            "urun": "Ayçekirdek İçi",
+            "miktar": "Toptan",
+            "aciklama": "Ekmek ve unlu mamul süslemeleri için soyulmuş ay çekirdeği içi."
+          }
+        ]
+      },
+      {
+        "slug": "ceviz",
+        "title": "Ceviz",
+        "img": "img/urunler/cat-kuruyemis.jpg",
+        "urunler": [
+          {
+            "urun": "Ceviz İçi Naturel",
+            "miktar": "Toptan",
+            "aciklama": "Kek, pasta ve geleneksel tatlılar için seçkin ceviz çeşidi."
+          },
+          {
+            "urun": "Ceviz Kelebek",
+            "miktar": "Toptan",
+            "aciklama": "Kek, pasta ve geleneksel tatlılar için seçkin ceviz çeşidi."
+          },
+          {
+            "urun": "Ceviz Pirinç",
+            "miktar": "Toptan",
+            "aciklama": "Kek, pasta ve geleneksel tatlılar için seçkin ceviz çeşidi."
+          },
+          {
+            "urun": "Kırık Ceviz Beyaz",
+            "miktar": "Toptan",
+            "aciklama": "Kek, pasta ve geleneksel tatlılar için seçkin ceviz çeşidi."
+          },
+          {
+            "urun": "Kırık Ceviz İçi",
+            "miktar": "Toptan",
+            "aciklama": "Kek, pasta ve geleneksel tatlılar için seçkin ceviz çeşidi."
+          },
+          {
+            "urun": "Toz Ceviz",
+            "miktar": "Toptan",
+            "aciklama": "Kek, pasta ve geleneksel tatlılar için seçkin ceviz çeşidi."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "tartolet-ve-biskuviler",
+    "title": "Tartolet ve Bisküviler",
+    "short": "Tartolet, Oreo ve Lotus bisküvi çeşitleri",
+    "desc": "Hızlı ve standart sunumlar için hazır tartolet tabanları, Oreo ve Lotus bisküvi çeşitleri.",
+    "img": "img/urunler/cat-tartolet-ve-biskuviler.jpg",
+    "items": [
+      {
+        "slug": "tartolet",
+        "title": "Tartolet",
+        "img": "img/urunler/tartolet.jpg",
+        "urunler": [
+          {
+            "urun": "Dondurma Külahı Kornet",
+            "miktar": "450 adet",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          },
+          {
+            "urun": "Dondurma Külahı Petekli",
+            "miktar": "400 adet",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          },
+          {
+            "urun": "Dondurma Külahı Sarma Kornet",
+            "miktar": "285 adet",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          },
+          {
+            "urun": "Sade Tartolet Tatlı",
+            "miktar": "240 adet",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          },
+          {
+            "urun": "Sade Tartolet Tuzlu",
+            "miktar": "240 adet",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          },
+          {
+            "urun": "Tartolet Kakaolu",
+            "miktar": "240 adet",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          },
+          {
+            "urun": "Tartolet Yuvarlak 9 cm",
+            "miktar": "9 cm",
+            "aciklama": "Hızlı ve standart sunumlar için kıtır hazır tartolet / külah tabanı."
+          }
+        ]
+      },
+      {
+        "slug": "oreo",
+        "title": "Oreo",
+        "img": "img/urunler/oreo.jpg",
+        "urunler": [
+          {
+            "urun": "Eti Fit Bisküvi Tozu",
+            "miktar": "Toptan",
+            "aciklama": "Cheesecake tabanı, magnolia ve pasta dolgusu için bisküvi ürünü."
+          },
+          {
+            "urun": "Eti Petibör Bisküvi",
+            "miktar": "200 gr x 44",
+            "aciklama": "Cheesecake tabanı, magnolia ve pasta dolgusu için bisküvi ürünü."
+          },
+          {
+            "urun": "Heyo Bisküvi Kremalı",
+            "miktar": "100 gr x 24",
+            "aciklama": "Cheesecake tabanı, magnolia ve pasta dolgusu için bisküvi ürünü."
+          },
+          {
+            "urun": "Kakaolu Bisküvi Tozu",
+            "miktar": "10 kg",
+            "aciklama": "Cheesecake tabanı, magnolia ve pasta dolgusu için bisküvi ürünü."
+          },
+          {
+            "urun": "Oreo",
+            "miktar": "228 gr x 12",
+            "aciklama": "Cheesecake tabanı, magnolia ve pasta dolgusu için bisküvi ürünü."
+          },
+          {
+            "urun": "Saklıköy Öğütülmüş Bisküvi",
+            "miktar": "10 kg",
+            "aciklama": "Cheesecake tabanı, magnolia ve pasta dolgusu için bisküvi ürünü."
+          }
+        ]
+      },
+      {
+        "slug": "lotus",
+        "title": "Lotus",
+        "img": "img/urunler/lotus.jpg",
+        "urunler": [
+          {
+            "urun": "Karamel Aromalı Bisküvi",
+            "miktar": "4,5 kg",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Karamelize Bisküvi Crumble",
+            "miktar": "Toptan",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Karamelize Bisküvi Tozu",
+            "miktar": "10 kg",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Korinitta Crumble Crispy Cookies",
+            "miktar": "4000 gr",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Korinitta Krep Kırığı Klasik",
+            "miktar": "2,5 kg",
+            "aciklama": "Pralin ve çikolatalı pastalara kalıcı kıtırlık veren ince krep kırığı."
+          },
+          {
+            "urun": "Korinitta Krep Kırığı Klasik",
+            "miktar": "750 gr",
+            "aciklama": "Pralin ve çikolatalı pastalara kalıcı kıtırlık veren ince krep kırığı."
+          },
+          {
+            "urun": "Korinitta Krep Kırığı Kırmızı Meyveler",
+            "miktar": "2,5 kg",
+            "aciklama": "Pralin ve çikolatalı pastalara kalıcı kıtırlık veren ince krep kırığı."
+          },
+          {
+            "urun": "Korinitta Krep Kırığı Mor Meyveler",
+            "miktar": "750 gr",
+            "aciklama": "Pralin ve çikolatalı pastalara kalıcı kıtırlık veren ince krep kırığı."
+          },
+          {
+            "urun": "Lotus Biscoff",
+            "miktar": "250 gr",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Lotus Biscoff",
+            "miktar": "4 x 250 gr",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Lotus Biscoff Crumble",
+            "miktar": "750 gr",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Lotus Biscoff Spread",
+            "miktar": "1,6 kg",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          },
+          {
+            "urun": "Lotus Crumble",
+            "miktar": "7,5 kg",
+            "aciklama": "Cheesecake, pasta tabanı ve çıtır katmanlar için karamelize bisküvi / krep kırığı."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "krokan",
+    "title": "Krokan",
+    "short": "Klasik krokan ve krokan lüks çeşitleri",
+    "desc": "Pasta, dondurma ve tatlı süslemeleri için çıtır klasik krokan ve krokan lüks çeşitleri.",
+    "img": "img/urunler/cat-krokan.jpg",
+    "items": [
+      {
+        "slug": "krokan-klasik",
+        "title": "Krokan",
+        "img": "img/urunler/krokan-klasik.jpg",
+        "urunler": [
+          {
+            "urun": "Karışık Krokan",
+            "miktar": "2 kg",
+            "aciklama": "Pasta ara katları ve süsleme için karamelize çıtır krokan."
+          }
+        ]
+      },
+      {
+        "slug": "krokan-luks",
+        "title": "Krokan Lüks",
+        "img": "img/urunler/krokan-luks.jpg",
+        "urunler": [
+          {
+            "urun": "Karışık Krokan Lüks",
+            "miktar": "1 kg",
+            "aciklama": "Yüksek kuruyemiş oranlı, premium karamelize çıtır krokan."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "konserve-cesitleri",
+    "title": "Konserve Çeşitleri",
+    "short": "Armut, şeftali, vişne, kiraz, kestane konserve ve donuk meyveler",
+    "desc": "Pasta dolguları, tartlar ve tatlı sunumları için armut, şeftali, vişne, kiraz ve kestane konserveleri.",
+    "img": "img/urunler/cat-konserve-cesitleri.jpg",
+    "items": [
+      {
+        "slug": "armut-konserve",
+        "title": "Armut Konserve",
+        "img": "img/urunler/armut-konserve.jpg",
+        "urunler": [
+          {
+            "urun": "Furisan Armut Konserve",
+            "miktar": "Toptan",
+            "aciklama": "Tart ve meyveli yaş pasta dolguları için armut konservesi."
+          }
+        ]
+      },
+      {
+        "slug": "seftali-konserve",
+        "title": "Şeftali Konserve",
+        "img": "img/urunler/seftali-konserve.jpg",
+        "urunler": [
+          {
+            "urun": "Furisan Şeftali Konserve",
+            "miktar": "Toptan",
+            "aciklama": "Hafif ve ferah meyveli pastalar için şeftali konservesi."
+          }
+        ]
+      },
+      {
+        "slug": "visne-konserve",
+        "title": "Vişne Konserve",
+        "img": "img/urunler/visne-konserve.jpg",
+        "urunler": [
+          {
+            "urun": "Furisan Vişne Konserve",
+            "miktar": "Toptan",
+            "aciklama": "Çikolatalı ve Kara Orman pastalar için mayhoş vişne konservesi."
+          },
+          {
+            "urun": "Özüm Vişne",
+            "miktar": "5 kg",
+            "aciklama": "Çikolatalı ve Kara Orman pastalar için mayhoş vişne konservesi."
+          }
+        ]
+      },
+      {
+        "slug": "kiraz-konserve",
+        "title": "Kiraz Konserve",
+        "img": "img/urunler/kiraz-konserve.jpg",
+        "urunler": [
+          {
+            "urun": "Ananas Konserve",
+            "miktar": "850 gr",
+            "aciklama": "Pasta üstü süsleme ve meyveli kekler için şekerleme / konserve."
+          },
+          {
+            "urun": "Furisan İncir Şekerleme",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü süsleme ve meyveli kekler için şekerleme / konserve."
+          },
+          {
+            "urun": "Furisan Kiraz Şekerleme",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü süsleme ve meyveli kekler için şekerleme / konserve."
+          },
+          {
+            "urun": "Furisan Portakal Şekerleme",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü süsleme ve meyveli kekler için şekerleme / konserve."
+          },
+          {
+            "urun": "Furisan Tutti Frutti",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü süsleme ve meyveli kekler için şekerleme / konserve."
+          }
+        ]
+      },
+      {
+        "slug": "kestane-konserve",
+        "title": "Kestane Konserve",
+        "img": "img/urunler/kestane-konserve.jpg",
+        "urunler": [
+          {
+            "urun": "Furisan Bütün Kestane",
+            "miktar": "Toptan",
+            "aciklama": "Kestaneli pasta ve tatlılar için kullanıma hazır kestane ürünü."
+          },
+          {
+            "urun": "Furisan Kırık Kestane",
+            "miktar": "Toptan",
+            "aciklama": "Kestaneli pasta ve tatlılar için kullanıma hazır kestane ürünü."
+          },
+          {
+            "urun": "Furisan Püre Kestane",
+            "miktar": "Toptan",
+            "aciklama": "Kestaneli pasta ve tatlılar için kullanıma hazır kestane ürünü."
+          }
+        ]
+      },
+      {
+        "slug": "donuk-meyveler",
+        "title": "Donuk Meyveler",
+        "img": "img/urunler/visne-konserve.jpg",
+        "urunler": [
+          {
+            "urun": "Dondurulmuş Çilek Kase",
+            "miktar": "1 kg",
+            "aciklama": "Soğuk zincirle korunan, sos ve pasta dolgusu için donuk meyve."
+          },
+          {
+            "urun": "Donuk Böğürtlen",
+            "miktar": "Toptan",
+            "aciklama": "Soğuk zincirle korunan, sos ve pasta dolgusu için donuk meyve."
+          },
+          {
+            "urun": "Donuk Frambuaz",
+            "miktar": "Toptan",
+            "aciklama": "Soğuk zincirle korunan, sos ve pasta dolgusu için donuk meyve."
+          },
+          {
+            "urun": "Donuk Mix Meyve",
+            "miktar": "Toptan",
+            "aciklama": "Soğuk zincirle korunan, sos ve pasta dolgusu için donuk meyve."
+          },
+          {
+            "urun": "Donuk Vişne",
+            "miktar": "Toptan",
+            "aciklama": "Soğuk zincirle korunan, sos ve pasta dolgusu için donuk meyve."
+          },
+          {
+            "urun": "Donuk Yaban Mersini",
+            "miktar": "Toptan",
+            "aciklama": "Soğuk zincirle korunan, sos ve pasta dolgusu için donuk meyve."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pasta-dekorasyon",
+    "title": "Pasta Dekorasyon",
+    "short": "Dekor sosları, dekoratif drajeler, gıda boyaları, dekor çikolata",
+    "desc": "Vitrin pastalarınıza son dokunuşu katacak dekor sosları, dekoratif drajeler, gıda boyaları ve dekor çikolatalar.",
+    "img": "img/urunler/cat-pasta-dekorasyon.jpg",
+    "items": [
+      {
+        "slug": "dekor-soslari",
+        "title": "Dekor Sosları",
+        "img": "img/urunler/dekor-soslari.jpg",
+        "urunler": [
+          {
+            "urun": "Dr. Gusto Parlatıcı Sprey",
+            "miktar": "250 ml",
+            "aciklama": "Pasta yüzeyi parlatma ve ince dekor çizgileri için profesyonel ürün."
+          },
+          {
+            "urun": "Şeker & Sugar Glazür Siyah",
+            "miktar": "100 gr",
+            "aciklama": "Pasta yüzeyi parlatma ve ince dekor çizgileri için profesyonel ürün."
+          }
+        ]
+      },
+      {
+        "slug": "dekoratif-drajeler",
+        "title": "Dekoratif Drajeler",
+        "img": "img/urunler/dekoratif-drajeler.jpg",
+        "urunler": [
+          {
+            "urun": "20 cm Gold Mum",
+            "miktar": "7 adet",
+            "aciklama": "Doğum günü ve kutlama pastaları için dekoratif sunum aksesuarı."
+          },
+          {
+            "urun": "20 cm Gümüş Mum",
+            "miktar": "7 adet",
+            "aciklama": "Doğum günü ve kutlama pastaları için dekoratif sunum aksesuarı."
+          },
+          {
+            "urun": "5 No Grogren Kurdele",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Alba Bitter Vermiçelli",
+            "miktar": "1000 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Alba Fildişi Vermiçelli",
+            "miktar": "1000 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Alba Frambuaz Vermiçelli",
+            "miktar": "1000 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Alba Sütlü Vermiçelli",
+            "miktar": "1000 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Bonibon Draje",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Disko Topu Altın",
+            "miktar": "10 adet",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto 2 mm Boncuk Altın",
+            "miktar": "100 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto 2 mm Boncuk Sedef",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto 8 mm Boncuk Mix",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto 8 mm Boncuk Sedef",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Altın Draje No:0",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Altın No:5",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gold No:2",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gold No:3",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gümüş No:1",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gümüş No:3",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gümüş No:4",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gümüş No:5",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Arjantin Draje Gümüş No:6",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Boncuk 4 mm Siyah",
+            "miktar": "250 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Mini Gül",
+            "miktar": "50 adet",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Dr. Gusto Çiçek Modelleme Kağıdı",
+            "miktar": "10 adet",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Fiyonk Gül Dekor",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Frambuaz Çokofleks",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Gofret Gül Büyük",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Gofret Gül Orta",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Güllaç Saffet Abdullah",
+            "miktar": "400 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Güllaç Saffet Kırımlı",
+            "miktar": "300 gr",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Korinitta Gofret Yazı Plakası Dikdörtgen",
+            "miktar": "24 adet",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Maytap",
+            "miktar": "Toptan",
+            "aciklama": "Doğum günü ve kutlama pastaları için dekoratif sunum aksesuarı."
+          },
+          {
+            "urun": "Mini Bonibon Draje",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Mum-Mum Altı-Maytap Set",
+            "miktar": "Toptan",
+            "aciklama": "Doğum günü ve kutlama pastaları için dekoratif sunum aksesuarı."
+          },
+          {
+            "urun": "Noel Baba Başı",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Pasta Gülü Şekerden",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Pasta Mumu",
+            "miktar": "Toptan",
+            "aciklama": "Doğum günü ve kutlama pastaları için dekoratif sunum aksesuarı."
+          },
+          {
+            "urun": "Pasta Süsü Parlak Kelebekler",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Pasta Üstü Renkli Top Süs",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Print-Eat A4 Bold",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Print-Eat A4 Slim",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Saten Kurdele 1 cm",
+            "miktar": "10 m",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Vermiçelli Karışık Şeker",
+            "miktar": "1 kg",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Zincir Makara Altın",
+            "miktar": "9 m",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Zincir Makara Gümüş",
+            "miktar": "9 m",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Zincir Makara Kırmızı",
+            "miktar": "9 m",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Çakıltaşı Draje Eko",
+            "miktar": "Toptan",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Şeffaf Yan Dekor 11x25",
+            "miktar": "11x25 cm",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Şeffaf Yan Dekor 7x25",
+            "miktar": "7x25 cm",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          },
+          {
+            "urun": "Şeffaf Yan Dekor 9x25",
+            "miktar": "9x25 cm",
+            "aciklama": "Vitrin ve özel gün pastaları için renkli draje, süs veya aksesuar."
+          }
+        ]
+      },
+      {
+        "slug": "gida-boyalari",
+        "title": "Gıda Boyaları",
+        "img": "img/urunler/gida-boyalari.jpg",
+        "urunler": [
+          {
+            "urun": "Dr. Gusto Altın Varak 16x16",
+            "miktar": "8 yaprak",
+            "aciklama": "Özel gün ve lüks pastalara parlak metalik dokunuş katan dekoratif varak."
+          },
+          {
+            "urun": "Dr. Gusto Gümüş Varak 16x16",
+            "miktar": "8 yaprak",
+            "aciklama": "Özel gün ve lüks pastalara parlak metalik dokunuş katan dekoratif varak."
+          },
+          {
+            "urun": "Dr. Gusto Gıda Dışı Metalik Toz Boya Pembe",
+            "miktar": "10 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Jel Boya Tüp Bayrak Kırmızı",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Jel Boya Tüp Sarı",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Sprey Boya Bakır",
+            "miktar": "250 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Sprey Boya Gold",
+            "miktar": "250 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Sprey Boya Gümüş",
+            "miktar": "250 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Sprey Boya Kırmızı",
+            "miktar": "250 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Sprey Boya Sedef",
+            "miktar": "250 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yağ Bazlı Lake Beyaz",
+            "miktar": "25 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yağ Bazlı Lake Sarı",
+            "miktar": "25 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yağ Bazlı Lake Yeşil",
+            "miktar": "25 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yağ Bazlı Toz Boya Sarı",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yağ Bazlı Toz Boya Yeşil",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yenilebilir Metalik Boya Çözücü",
+            "miktar": "120 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yenilebilir Metalik Toz Altın",
+            "miktar": "10 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Dr. Gusto Yenilebilir Metalik Toz Gümüş",
+            "miktar": "10 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Kahverengi",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Kırmızı",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Mavi",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Mor",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Pembe",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Sarı",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Siyah",
+            "miktar": "300 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Turuncu",
+            "miktar": "300 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Jel Gıda Renklendiricisi Yeşil",
+            "miktar": "300 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Limpo Sıvı Gıda Boyası Pembe",
+            "miktar": "250 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Bayrak Kırmızısı",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Kahverengi",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Kırmızı",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Lacivert",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Mavi",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Mor",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Pembe",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Sarı",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Siyah",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Turuncu",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "FO Sıvı Gıda Renklendiricisi - Yeşil",
+            "miktar": "280 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Lacivert",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Mavi",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Mor",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Pembe",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Sarı",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Siyah",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Jel Gıda Boyası Yeşil",
+            "miktar": "100 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Sıvı Gıda Renklendiricisi Pembe",
+            "miktar": "150 ml",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          },
+          {
+            "urun": "Şeker & Sugar Yağ Bazlı Toz Gıda Boyası Kırmızı",
+            "miktar": "25 gr",
+            "aciklama": "Krema, şeker hamuru ve çikolata renklendirme için gıda boyası / varak."
+          }
+        ]
+      },
+      {
+        "slug": "dekor-cikolatalar",
+        "title": "Dekor Çikolatalar",
+        "img": "img/urunler/dekor-cikolatalar.jpg",
+        "urunler": [
+          {
+            "urun": "Barlo Chocolate Beyaz Bukle Çikolata 7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Barlo Chocolate Bitter Bukle Çikolata 7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Barlo Chocolate Frambuaz Bukle Çikolata 7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Barlo Chocolate Mermer Bukle Çikolata 7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Barlo Chocolate Sütlü Bukle Çikolata 7 mm",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Büyük Yelpaze Dekor",
+            "miktar": "45 adet",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Elit Bohem Kapaklı Asetat Kutu TM.0106527",
+            "miktar": "12 x 175 gr",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Ç. Mutlu Yıllar Kalp NY004",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Beyaz Kar Tanesi KRT001",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Kelebek",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Kırmızı Kartanesi KRT004",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Papatya",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Yuvarlak DS002",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Çam Ağacı NY008",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Dekor Çikolata Çubuk",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Hasır Çikolata Bitter",
+            "miktar": "2,5 kg",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Hasır Çikolata Fildişi",
+            "miktar": "2,5 kg",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Hasır Çikolata Frambuaz",
+            "miktar": "2,5 kg",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Hasır Çikolata Sütlü",
+            "miktar": "2,5 kg",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Kalp Dekor Çikolata",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Kare Dekor Çikolata",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Kare Kırmızı Mutlu Yıllar Dekor Çikolata NY003",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Kozalak Dekor Çikolata KZL003",
+            "miktar": "192 adet",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Kırmızı Kare Dekor Kartanesi NY001",
+            "miktar": "288 adet",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          },
+          {
+            "urun": "Korinitta Üçgen Dekor Çikolata",
+            "miktar": "Toptan",
+            "aciklama": "Pasta üstü ve kenar sunumu için hazır çikolata figür, bukle veya hasır."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "ekipman",
+    "title": "Ekipman",
+    "short": "Pasta altlıkları, kase-kapsül ambalajlar, kalıp ve mutfak ekipmanları",
+    "desc": "Pastane ve imalathaneler için dayanıklı pasta altlıkları, servis kaseleri, kapsüller, kalıplar, sıkma torbaları ve mutfak ekipmanları.",
+    "img": "img/urunler/cat-ekipman.jpg",
+    "items": [
+      {
+        "slug": "pasta-altliklari",
+        "title": "Pasta Altlıkları",
+        "img": "img/urunler/pasta-altliklari.jpg",
+        "urunler": [
+          {
+            "urun": "11x11 cm Beyaz Kare Tek Pasta Altı 3 mm",
+            "miktar": "11x11 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "11x11 cm Beyaz Kare Tek Pasta Altı Kalın",
+            "miktar": "50 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "11x11 cm Gold Kare Tek Pasta Altı",
+            "miktar": "11x11 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "16 cm Gold Turta Altı Kalın",
+            "miktar": "16 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "16x16 cm Beyaz Kare Pasta Altı 3 mm",
+            "miktar": "16x16 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "18 cm Gold Turta Altı Kalın",
+            "miktar": "18 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "18x18 cm Beyaz Kare Pasta Altı 3 mm",
+            "miktar": "18x18 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "18x18 cm Beyaz Kare Pasta Altı Kalın",
+            "miktar": "50 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "20 cm Gold Turta Altı Kalın",
+            "miktar": "20 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "20x20 Beyaz Pasta Altı Kare",
+            "miktar": "20x20 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "20x20 cm Gold Mendil Kare",
+            "miktar": "20x20 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "21x21 cm Beyaz Kare Pasta Altı 3 mm",
+            "miktar": "21x21 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "21x21 cm Beyaz Kare Pasta Altı Kalın",
+            "miktar": "50 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "22 cm Gold Turta Altı Kalın",
+            "miktar": "22 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "22x22 cm Beyaz Kare Pasta Altı 3 mm",
+            "miktar": "22x22 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "24 cm Gold Turta Altı Kalın",
+            "miktar": "24 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "24x24 cm Beyaz Kare Pasta Altı 3 mm",
+            "miktar": "24x24 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "24x24 cm Beyaz Kare Pasta Altı Kalın",
+            "miktar": "50 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "24x24 Gold Turta Altı Kare",
+            "miktar": "24x24 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "25x25 cm Gold Pasta Altı 3 mm",
+            "miktar": "25 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "26 cm Gold Turta Altı Kalın",
+            "miktar": "26 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "26x35 cm Beyaz Pasta Altı",
+            "miktar": "15 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "28 cm Gold Turta Altı Kalın",
+            "miktar": "28 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "30x30 cm Beyaz Pasta Altı 3 mm",
+            "miktar": "25 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "30x30 cm Gold Pasta Altı 3 mm",
+            "miktar": "25 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "30x34 cm Beyaz Pasta Altı",
+            "miktar": "15 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "30x34 cm Gold Pasta Altı",
+            "miktar": "15 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "32x32 cm Beyaz Pasta Altı 3 mm",
+            "miktar": "32x32 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "34x34 cm Beyaz Pasta Altı 3 mm",
+            "miktar": "25 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "34x34 cm Gold Pasta Altı 3 mm",
+            "miktar": "25 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "34x40 cm Gold Pasta Altı",
+            "miktar": "15 adet",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "36x36x3 Yuvarlak Strafor",
+            "miktar": "36x36x3 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "40x40 cm Beyaz Pasta Altı 3 mm",
+            "miktar": "40x40 cm",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "Baton Turta Altı Kalın Gold",
+            "miktar": "Toptan",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          },
+          {
+            "urun": "Tek Pasta Altı Yuvarlak",
+            "miktar": "Toptan",
+            "aciklama": "Pastaların güvenli taşınması ve şık sunumu için dayanıklı pasta altlığı."
+          }
+        ]
+      },
+      {
+        "slug": "ambalaj-ve-kapsuller",
+        "title": "Ambalaj, Kase & Kapsüller",
+        "img": "img/urunler/cat-ekipman.jpg",
+        "urunler": [
+          {
+            "urun": "270 cc Trend Kapaklı Kavanoz",
+            "miktar": "270 cc · 190 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "40x60 cm Pişirme Kağıdı",
+            "miktar": "5 kg",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "45 cm Streç Film Stone (45x300 8 mikron)",
+            "miktar": "45x300 cm",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Büyük Ekler Kapsül",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Cam Kavanoz Magnolia 330 cc",
+            "miktar": "330 cc",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Güveç Tekli",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kapaklı Oval Dikdörtgen Kutu 300 cc Benetta",
+            "miktar": "300 cc",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kapsül No: 3",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kapsül No: 5",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kapsül No:0",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kapsül No:1",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Karaman Kase 275 cc",
+            "miktar": "275 cc",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Korinitta Pişirme Kağıdı Premium",
+            "miktar": "5 kg",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kraft Poşet Büyük",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Kraft Poşet Küçük",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Küçük Ekler Kapsül",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Magnolia Kapak",
+            "miktar": "Toptan",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Modern Ayaklı Kase MAY312 (Koli İçi 500'lü)",
+            "miktar": "10 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Modern Bombe Kapak MAY312 (Koli İçi 1000'li)",
+            "miktar": "100 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Pasti Pasta Kapsülü No:5 50x37 mm",
+            "miktar": "500 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Plastik Güveç Kapak",
+            "miktar": "100 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sup Kapak Bombe Derin",
+            "miktar": "200 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sup Kapak Kristal",
+            "miktar": "100 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sup Kapak Kristal",
+            "miktar": "50 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sup Kase Derin",
+            "miktar": "100 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sup Kase Kristal",
+            "miktar": "25 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sütlaç Kapak",
+            "miktar": "100 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Sütlaç Kase",
+            "miktar": "100 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Tartolet Kapsülü Beyaz 80x22 mm",
+            "miktar": "80x22 mm",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Yağlı Kağıt 40x60",
+            "miktar": "500 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Çöp Torbası Siyah Endüstriyel 72*95cm Battal Boy",
+            "miktar": "72x95 cm",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          },
+          {
+            "urun": "Çöp Torbası Siyah Jumbo 80x110",
+            "miktar": "1400 gr · 20 adet",
+            "aciklama": "Pastane ve imalathaneler için tek kullanımlık kase, kapsül ve sarf malzemesi."
+          }
+        ]
+      },
+      {
+        "slug": "kalip-ve-mutfak-ekipmanlari",
+        "title": "Kalıp, Sıkma Torbası & Ekipman",
+        "img": "img/urunler/cat-ekipman.jpg",
+        "urunler": [
+          {
+            "urun": "Aşçı Fırça No:5",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Baton Kek Kalıbı 95/53/47 Mini",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Baton Kek Kalıbı Küçük 165x65x45",
+            "miktar": "165x65x45 cm",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Bens 51 cm Şanti Torbası Kullan At Kaymaz Sarı Kutu",
+            "miktar": "72 adet",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Beyaz Muffin Kalıbı",
+            "miktar": "24 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Bone",
+            "miktar": "24 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Dekoratif Duy Büyük",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Eldiven Nitril Pudrasız Medium Mavi",
+            "miktar": "100 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Eldiven Nitril Pudrasız Siyah Large",
+            "miktar": "100 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Eldiven Nitril Pudrasız Siyah Medium",
+            "miktar": "100 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Eldiven Siyah Nitril Pudrasız Small",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Fırın Eldiveni 40 cm",
+            "miktar": "40 cm",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Galoş Stone",
+            "miktar": "100 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Glaso Teli 40x60 İnce Tel",
+            "miktar": "40x60 cm",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Hamur Kazıyıcı",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Kolluk",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Korinitta Kullan At Şanti Torba Kalem 10x25",
+            "miktar": "100 adet",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Korinitta Şanti Torbası Ekstra 26x63",
+            "miktar": "26x63 cm",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Krema Sıkma Torbası Gold 24x49",
+            "miktar": "72 adet",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Krema Torbası Anti Bakteriyel 7-60",
+            "miktar": "Toptan",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Krema Torbası Antibakteriyel No: 8-65 cm",
+            "miktar": "65 cm",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Krema Torbası Antibakteriyel No:10*75",
+            "miktar": "10x75 cm",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Kürek Şaşula No: 3",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Kürek Şaşula No:4",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Küvet 1/1-150",
+            "miktar": "20 lt",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Lokanta Kepçe No:3",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Palet Bıçağı 30 cm PPDM-30",
+            "miktar": "30 cm",
+            "aciklama": "Pandispanya kesimi ve pürüzsüz sıvama için paslanmaz pastacılık bıçağı."
+          },
+          {
+            "urun": "Pasta Kesme Hızarı 43 cm 71496 (Pandispanya Testere)",
+            "miktar": "43 cm",
+            "aciklama": "Yüksek hacimli ve esnek dilimlenebilir profesyonel pandispanya miksi."
+          },
+          {
+            "urun": "Pastry Basmalı Sayı Set",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Pipe - It Şanti Torbası Eko 26 X 50",
+            "miktar": "72 adet",
+            "aciklama": "Krema ve ganaj sıkımı için yüksek dayanımlı pastacılık sıkma torbası."
+          },
+          {
+            "urun": "Pirge Palet Bıçağı Küt Uç 30 cm",
+            "miktar": "30 cm",
+            "aciklama": "Pandispanya kesimi ve pürüzsüz sıvama için paslanmaz pastacılık bıçağı."
+          },
+          {
+            "urun": "Pirge Pasta Bıçağı Lazer Dişli 30 cm 71474/B Saçak",
+            "miktar": "30 cm",
+            "aciklama": "Pandispanya kesimi ve pürüzsüz sıvama için paslanmaz pastacılık bıçağı."
+          },
+          {
+            "urun": "Pirge Saçak Bıçağı 30 cm 71474/A",
+            "miktar": "30 cm",
+            "aciklama": "Pandispanya kesimi ve pürüzsüz sıvama için paslanmaz pastacılık bıçağı."
+          },
+          {
+            "urun": "PVC Önlük",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Pürmüz Set Golf",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Silikon Fırın Eldiveni Tekli",
+            "miktar": "Toptan",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Silpat 40x60 cm",
+            "miktar": "40x60 cm",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Tulip Kek Kalıbı",
+            "miktar": "200 adet",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          },
+          {
+            "urun": "Yuvarlak Kek Kalıbı Büyük 170x55",
+            "miktar": "170x55 cm",
+            "aciklama": "İmalathane üretimi için profesyonel kalıp, sıkma torbası ve el ekipmanı."
+          }
+        ]
+      }
+    ]
+  }
+]
