@@ -173,7 +173,7 @@
 .studio-main { padding-top: 2rem; }
 .studio-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(310px, .85fr);
+  grid-template-columns: minmax(0, 1.5fr) minmax(340px, .8fr);
   gap: 2.2rem;
   align-items: start;
 }
@@ -239,16 +239,30 @@
 .studio-sidebar { position: sticky; top: 88px; }
 .preview-card {
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: 22px; padding: 1.35rem; box-shadow: var(--shadow);
+  border-radius: 22px; padding: 1.25rem 1.35rem; box-shadow: var(--shadow);
+  max-height: calc(100vh - 104px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--red) 55%, var(--border)) var(--bg-alt);
 }
+.preview-card::-webkit-scrollbar { width: 8px; }
+.preview-card::-webkit-scrollbar-track { background: var(--bg-alt); border-radius: 999px; margin: 12px 0; }
+.preview-card::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--red) 55%, var(--border)); border-radius: 999px; }
+.preview-card::-webkit-scrollbar-thumb:hover { background: var(--red); }
+@media (max-width: 980px) {
+  .studio-sidebar { position: static; }
+  .preview-card { max-height: none; overflow-y: visible; }
+}
+.bakery-jump-btn { padding: .52rem 1.05rem; font-size: .86rem; white-space: nowrap; }
 .preview-top { display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; margin-bottom: .9rem; }
 .preview-top h3 { margin: 0; font-size: 1.2rem; }
 .preview-badge { font-size: .75rem; font-weight: 700; color: var(--accent-text); background: var(--red-soft); padding: .26rem .68rem; border-radius: 999px; white-space: nowrap; }
 
 .cake-stage {
   background: radial-gradient(circle at 50% 35%, var(--red-soft), var(--bg-alt) 72%);
-  border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem 1rem 1.1rem;
-  min-height: 210px; display: flex; align-items: flex-end; justify-content: center; margin-bottom: 1rem;
+  border: 1px solid var(--border); border-radius: 16px; padding: 1.15rem 1rem .95rem;
+  min-height: 176px; display: flex; align-items: flex-end; justify-content: center; margin-bottom: .9rem;
 }
 .cake-visual { display: flex; flex-direction: column; align-items: center; width: 100%; max-width: 235px; }
 .cake-toppings { display: flex; justify-content: center; gap: 8px; min-height: 16px; margin-bottom: -4px; z-index: 3; }
@@ -512,4 +526,15 @@
   .rec-table th, .rec-table td { padding: 5px 8px !important; font-size: 10.5px !important; }
   .rec-table tbody tr.row-unchecked { display: none !important; }
   .gram-pill { background: #fdecef !important; color: #a80d26 !important; font-size: 10px !important; padding: 1px 6px !important; }
+}
+
+/* ===== Grup Küçültme / Genişletme ===== */
+.rec-group-title[data-collapse-group] { cursor: pointer; }
+.rec-group-title[data-collapse-group]:hover h3 { color: var(--accent-text); }
+.rec-group.is-collapsed .rec-group-head { border-bottom: 0; }
+.rec-group.is-collapsed .rec-table-wrap { display: none; }
+.collapse-btn { background: var(--bg-alt); }
+@media print {
+  .rec-group.is-collapsed .rec-table-wrap { display: block !important; }
+  .rec-group.is-collapsed .rec-group-head { border-bottom: 1px solid #cfcfd6 !important; }
 }

@@ -40,11 +40,13 @@
   function runCounter(el) {
     var target = parseInt(el.getAttribute("data-count"), 10);
     var suffix = el.getAttribute("data-suffix") || "";
+    var plain = el.hasAttribute("data-plain") || (target >= 1900 && target <= 2100);
     var start = performance.now(), dur = 1600;
     function tick(now) {
       var p = Math.min((now - start) / dur, 1);
       var eased = 1 - Math.pow(1 - p, 3);
-      el.textContent = Math.round(target * eased).toLocaleString("tr-TR") + suffix;
+      var val = Math.round(target * eased);
+      el.textContent = (plain ? String(val) : val.toLocaleString("tr-TR")) + suffix;
       if (p < 1) requestAnimationFrame(tick);
     }
     requestAnimationFrame(tick);
@@ -81,9 +83,6 @@
   var prodBackBtn = document.getElementById("prod-back-btn");
   var prodBackLabel = document.getElementById("prod-back-label");
   var prodQuoteBtn = document.getElementById("prod-quote-btn");
-  var prodViewImg = document.getElementById("prod-view-img");
-  var prodViewCat = document.getElementById("prod-view-cat");
-  var prodViewTitle = document.getElementById("prod-view-title");
   var prodTableBody = document.getElementById("prod-table-body");
 
   if (catOverview && catDetails.length) {
@@ -110,7 +109,7 @@
           catCrumb.appendChild(document.createTextNode(" / "));
           if (itemObj) {
             var a = document.createElement("a");
-            a.href = "urunlerimiz.html?kategori=" + encodeURIComponent(catObj.slug);
+            a.href = "/urunlerimiz/" + encodeURIComponent(catObj.slug);
             a.className = "crumb-btn";
             a.textContent = catObj.title;
             a.addEventListener("click", function (ev) {
@@ -147,7 +146,7 @@
         var h2 = target.querySelector("h2");
         setCrumbs({ slug: slug, title: h2 ? h2.textContent : slug }, null);
         if (push) {
-          try { history.pushState({ kat: slug, urun: "" }, "", "?kategori=" + encodeURIComponent(slug)); } catch (e) {}
+          try { history.pushState({ kat: slug, urun: "" }, "", "/urunlerimiz/" + encodeURIComponent(slug)); } catch (e) {}
           window.scrollTo({ top: 0, behavior: "smooth" });
         }
       } else {
@@ -157,7 +156,7 @@
         setActiveChip("");
         setCrumbs(null, null);
         if (push) {
-          try { history.pushState({ kat: "", urun: "" }, "", window.location.pathname); } catch (e) {}
+          try { history.pushState({ kat: "", urun: "" }, "", "/urunlerimiz"); } catch (e) {}
           window.scrollTo({ top: 0, behavior: "smooth" });
         }
       }
@@ -220,15 +219,9 @@
         setActiveChip(foundCat.slug);
         setCrumbs(foundCat, foundItem);
 
-        if (prodViewImg) {
-          prodViewImg.src = foundItem.img;
-          prodViewImg.alt = foundItem.title;
-        }
-        if (prodViewCat) prodViewCat.textContent = foundCat.title;
-        if (prodViewTitle) prodViewTitle.textContent = foundItem.title;
         if (prodBackLabel) prodBackLabel.textContent = foundCat.title + " Kategorisine Dön";
         if (prodQuoteBtn) {
-          prodQuoteBtn.href = "iletisim.html?urun=" + encodeURIComponent(foundCat.title + " - " + foundItem.title) + "#basvuru";
+          prodQuoteBtn.href = "/iletisim?urun=" + encodeURIComponent(foundCat.title + " - " + foundItem.title) + "#basvuru";
         }
         renderTableRows(foundItem.urunler);
 
@@ -237,7 +230,7 @@
             history.pushState(
               { kat: foundCat.slug, urun: foundItem.slug },
               "",
-              "?kategori=" + encodeURIComponent(foundCat.slug) + "&urun=" + encodeURIComponent(foundItem.slug)
+              "/urunlerimiz/" + encodeURIComponent(foundCat.slug) + "/" + encodeURIComponent(foundItem.slug)
             );
           } catch (e) {}
           window.scrollTo({ top: 0, behavior: "smooth" });
@@ -265,14 +258,26 @@
       });
     });
 
-    function syncFromUrl() {
+    function parseCatalogRoute() {
       var p = new URLSearchParams(window.location.search);
       var qCat = p.get("kategori") || "";
       var qUrun = p.get("urun") || "";
-      if (qUrun) {
-        openProductView(qCat, qUrun, false);
-      } else if (qCat) {
-        openCategory(qCat, false);
+      if (!qCat && !qUrun) {
+        var segs = window.location.pathname.replace(/^\/+|\/+$/g, "").split("/");
+        if (segs[0] === "urunlerimiz") {
+          if (segs[1]) qCat = decodeURIComponent(segs[1]);
+          if (segs[2]) qUrun = decodeURIComponent(segs[2]);
+        }
+      }
+      return { cat: qCat, urun: qUrun };
+    }
+
+    function syncFromUrl() {
+      var rt = parseCatalogRoute();
+      if (rt.urun) {
+        openProductView(rt.cat, rt.urun, false);
+      } else if (rt.cat) {
+        openCategory(rt.cat, false);
       } else {
         openCategory("", false);
       }
@@ -355,7 +360,7 @@
           td1.textContent = h.row.urun;
           td2.textContent = h.row.miktar || "Toptan";
           var a = document.createElement("a");
-          a.href = "urunlerimiz.html?kategori=" + encodeURIComponent(h.cat.slug) + "&urun=" + encodeURIComponent(h.item.slug);
+          a.href = "/urunlerimiz/" + encodeURIComponent(h.cat.slug) + "/" + encodeURIComponent(h.item.slug);
           a.className = "search-cat-link";
           a.textContent = h.cat.title + " › " + h.item.title;
           a.addEventListener("click", function (ev) {
@@ -397,10 +402,48 @@
     }
 
     window.addEventListener("popstate", syncFromUrl);
-    var initP = new URLSearchParams(window.location.search);
-    if (initP.get("urun") || initP.get("kategori")) {
+    var initRt = parseCatalogRoute();
+    if (initRt.urun || initRt.cat) {
       syncFromUrl();
     }
+  }
+
+
+  // ----- KVKK Aydınlatma Metni Modalı -----
+  var kvkkModal = document.getElementById("kvkk-modal");
+  var kvkkOpenBtn = document.getElementById("kvkk-open-btn");
+  var kvkkCloseBtn = document.getElementById("kvkk-close-btn");
+  var kvkkCancelBtn = document.getElementById("kvkk-cancel-btn");
+  var kvkkAcceptBtn = document.getElementById("kvkk-accept-btn");
+  var kvkkCheck = document.getElementById("kvkk-check");
+
+  function closeKvkkModal() {
+    if (!kvkkModal) return;
+    kvkkModal.hidden = true;
+    document.body.style.overflow = "";
+  }
+  function openKvkkModal() {
+    if (!kvkkModal) return;
+    kvkkModal.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (kvkkCloseBtn) kvkkCloseBtn.focus();
+  }
+  if (kvkkOpenBtn) kvkkOpenBtn.addEventListener("click", openKvkkModal);
+  if (kvkkCloseBtn) kvkkCloseBtn.addEventListener("click", closeKvkkModal);
+  if (kvkkCancelBtn) kvkkCancelBtn.addEventListener("click", closeKvkkModal);
+  if (kvkkAcceptBtn) {
+    kvkkAcceptBtn.addEventListener("click", function () {
+      if (kvkkCheck) kvkkCheck.checked = true;
+      closeKvkkModal();
+    });
+  }
+  if (kvkkModal) {
+    kvkkModal.addEventListener("click", function (ev) {
+      if (ev.target === kvkkModal) closeKvkkModal();
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && !kvkkModal.hidden) closeKvkkModal();
+    });
   }
 
   // ----- Başvuru formu -----

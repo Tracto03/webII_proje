@@ -6,7 +6,7 @@
  * Çalıştırma:
  *     npm start
  * Site:   http://localhost:8000
- * Admin:  http://localhost:8000/admin   (kullanıcı adı: admin)
+ * Admin:  http://localhost:8000/admin   (varsayılan kullanıcı adı: admin)
  */
 const crypto = require("crypto");
 const fs = require("fs");
@@ -16,6 +16,7 @@ const initSqlJs = require("sql.js");
 
 const BASE_DIR = __dirname;
 const PUBLIC_DIR = path.join(BASE_DIR, "public");
+const DB_DIR = path.join(BASE_DIR, "database");
 const DB_PATH = process.env.DB_PATH || path.join(BASE_DIR, "basvurular.db");
 const HOST = process.env.HOST || "0.0.0.0";
 const PORT = parseInt(process.env.PORT || "8000", 10);
@@ -42,12 +43,21 @@ const ROUTES = {
   "/tedarikcilerimiz": "tedarikcilerimiz.html",
   "/iletisim": "iletisim.html",
   "/pasta-tasarla": "pasta-tasarla.html",
+  "/cerez-politikasi": "cerez-politikasi.html",
+  "/kvkk": "kvkk.html",
 };
 
 const BASVURU_TURLERI = {
   musteri: "Müşteri / Bayi",
   tedarikci: "Tedarikçi",
   diger: "Diğer",
+};
+
+const BASVURU_DURUMLARI = {
+  yeni: "Yeni",
+  inceleniyor: "İnceleniyor",
+  teklif_verildi: "Teklif Verildi",
+  tamamlandi: "Tamamlandı",
 };
 
 const EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
@@ -58,7 +68,8 @@ let db = null;
 // ---------- Veritabanı (SQLite / sql.js) ----------
 async function initDb() {
   const SQL = await initSqlJs();
-  if (fs.existsSync(DB_PATH)) {
+  const dbExisted = fs.existsSync(DB_PATH);
+  if (dbExisted) {
     const fileBuffer = fs.readFileSync(DB_PATH);
     db = new SQL.Database(fileBuffer);
   } else {
@@ -71,18 +82,48 @@ async function initDb() {
       olusturma TEXT NOT NULL DEFAULT (datetime('now','localtime')),
       tur TEXT NOT NULL,
       ad_soyad TEXT NOT NULL,
-      firma TEXT,
-      vergi_no TEXT,
+      firma TEXT DEFAULT '',
+      vergi_no TEXT DEFAULT '',
       email TEXT NOT NULL,
       telefon TEXT NOT NULL,
       il TEXT NOT NULL,
-      ilce TEXT,
+      ilce TEXT DEFAULT '',
       adres TEXT NOT NULL,
-      mesaj TEXT,
-      ip TEXT,
-      okundu INTEGER NOT NULL DEFAULT 0
+      mesaj TEXT DEFAULT '',
+      ip TEXT DEFAULT '',
+      okundu INTEGER NOT NULL DEFAULT 0,
+      durum TEXT NOT NULL DEFAULT 'yeni',
+      admin_notu TEXT DEFAULT '',
+      guncelleme TEXT DEFAULT ''
     )
   `);
+
+  // Eski veritabanları için güvenli şema göçü (migration)
+  const existingCols = queryAll("PRAGMA table_info(basvurular)").map((c) => c.name);
+  if (!existingCols.includes("durum")) {
+    db.run("ALTER TABLE basvurular ADD COLUMN durum TEXT NOT NULL DEFAULT 'yeni'");
+  }
+  if (!existingCols.includes("admin_notu")) {
+    db.run("ALTER TABLE basvurular ADD COLUMN admin_notu TEXT DEFAULT ''");
+  }
+  if (!existingCols.includes("guncelleme")) {
+    db.run("ALTER TABLE basvurular ADD COLUMN guncelleme TEXT DEFAULT ''");
+  }
+
+  // Yeni oluşturulan boş veritabanına örnek test kayıtlarını yükle (DISABLE_SEED=true ile kapatılabilir)
+  const countRow = queryAll("SELECT COUNT(*) AS cnt FROM basvurular")[0];
+  if (!dbExisted && countRow && Number(countRow.cnt) === 0 && process.env.DISABLE_SEED !== "true") {
+    const seedPath = path.join(DB_DIR, "seed.sql");
+    if (fs.existsSync(seedPath)) {
+      try {
+        const seedSql = fs.readFileSync(seedPath, "utf8");
+        db.run(seedSql);
+      } catch (e) {
+        console.warn("[!] Örnek seed.sql yüklenemedi:", e.message);
+      }
+    }
+  }
+
   saveDb();
 }
 
@@ -242,7 +283,6 @@ function hasValidSession(req) {
     }
     adminSessions.delete(sid);
   }
-  // Eski Basic Auth istemcileriyle uyumluluk
   const header = req.headers.authorization || "";
   if (header.startsWith("Basic ")) {
     try {
@@ -264,13 +304,17 @@ function requireAuth(req, res, next) {
   if (hasValidSession(req)) {
     return next();
   }
-  if (req.method === "POST" || (req.headers.accept || "").includes("application/json")) {
+  if (
+    req.method !== "GET" ||
+    req.path.startsWith("/api/") ||
+    (req.headers.accept || "").includes("application/json")
+  ) {
     return res.status(401).json({ ok: false, error: "Oturum gerekli." });
   }
   return res.redirect("/admin/login");
 }
 
-// ---------- Pasta Tasarla Mesaj Çözümleyici (Admin Paneli İçin) ----------
+// ---------- Pasta Tasarla Mesaj Çözümleyici ----------
 function parsePastaMessage(raw) {
   const text = String(raw || "").trim();
   if (!text) return null;
@@ -300,7 +344,6 @@ function parsePastaMessage(raw) {
     }
 
     if (section === "products") {
-      // Format 1 (yeni): "- Ürün Adı | 10 kg | Kullanım Rolü | Hangi Pastalar"
       if (line.startsWith("- ")) {
         const parts = line.slice(2).split("|").map((p) => p.trim());
         products.push({
@@ -311,7 +354,6 @@ function parsePastaMessage(raw) {
         });
         continue;
       }
-      // Format 2 (eski): "1. Grup: ürün1, ürün2"
       const mNum = line.match(/^\d+\.\s*(.+)$/);
       if (mNum) {
         const body = mNum[1];
@@ -336,7 +378,6 @@ function parsePastaMessage(raw) {
       }
     }
 
-    // Cake key:value lines
     if (section === "cake" && currentCake) {
       currentCake.details.push(line);
     } else if (section === "header") {
@@ -410,7 +451,6 @@ function renderAdminMessageCell(mesaj) {
 const app = express();
 app.disable("x-powered-by");
 
-// Güvenlik başlıkları
 app.use((req, res, next) => {
   res.setHeader("X-Content-Type-Options", "nosniff");
   res.setHeader("X-Frame-Options", "DENY");
@@ -447,7 +487,7 @@ app.get("/api/urunler", (req, res) => {
   res.sendFile(path.join(BASE_DIR, "data", "urunler.json"));
 });
 
-// Başvuru API
+// CRUD - CREATE: Yeni başvuru ekleme
 app.post("/api/basvuru", (req, res) => {
   res.setHeader("Cache-Control", "no-store");
   const data = req.body;
@@ -472,8 +512,8 @@ app.post("/api/basvuru", (req, res) => {
 
   db.run(
     `INSERT INTO basvurular
-     (olusturma, tur, ad_soyad, firma, vergi_no, email, telefon, il, ilce, adres, mesaj, ip)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?,?)`,
+     (olusturma, tur, ad_soyad, firma, vergi_no, email, telefon, il, ilce, adres, mesaj, ip, okundu, durum, admin_notu, guncelleme)
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,0,'yeni','','')`,
     [
       nowIstanbul(),
       out.tur,
@@ -491,7 +531,7 @@ app.post("/api/basvuru", (req, res) => {
   );
   saveDb();
 
-  return res.status(200).json({ ok: true });
+  return res.status(201).json({ ok: true });
 });
 
 // ---------- Yönetim Giriş Sayfası (/admin/login) ----------
@@ -499,7 +539,7 @@ function renderLoginPage(errorMsg = "") {
   return `<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yönetim Girişi | Carma Pastacılık</title>
-<link rel="icon" href="/img/carma-favicon.png?v=6" type="image/png">
+<link rel="icon" href="/img/carma-favicon.png?v=12" type="image/png">
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font:15px/1.5 system-ui,-apple-system,sans-serif;background:radial-gradient(circle at top right,#fdecef,#f4f4f7 55%);color:#17171a}
@@ -518,9 +558,9 @@ button:hover{background:#9b0d24}
 .back:hover{color:#c8102e}
 </style></head><body>
 <div class="login-card">
-  <div class="logo-wrap"><img src="/img/logo.png?v=6" alt="Carma Pastacılık"></div>
+  <div class="logo-wrap"><img src="/img/logo.png?v=12" alt="Carma Pastacılık"></div>
   <h1>Yönetim Paneli</h1>
-  <p class="sub">Başvuruları ve Pasta Tasarla taleplerini görüntülemek için giriş yapın.</p>
+  <p class="sub">Başvuruları ve Pasta Tasarla taleplerini yönetmek için giriş yapın.</p>
   ${errorMsg ? `<div class="err">${escapeHtml(errorMsg)}</div>` : ""}
   <form method="POST" action="/admin/login">
     <label for="username">Kullanıcı Adı</label>
@@ -529,7 +569,7 @@ button:hover{background:#9b0d24}
     <input id="password" name="password" type="password" autocomplete="current-password" required placeholder="••••••••">
     <button type="submit">Giriş Yap</button>
   </form>
-  <a class="back" href="/">← Siteye dön</a>
+  <a class="back" href="/">Siteye dön</a>
 </div></body></html>`;
 }
 
@@ -555,7 +595,7 @@ app.post("/admin/login", (req, res) => {
     const sid = createSession(user);
     res.setHeader(
       "Set-Cookie",
-      `${SESSION_COOKIE}=${encodeURIComponent(sid)}; HttpOnly; Path=/admin; SameSite=Lax; Max-Age=${Math.floor(SESSION_TTL_MS / 1000)}`
+      `${SESSION_COOKIE}=${encodeURIComponent(sid)}; HttpOnly; Path=/; SameSite=Lax; Max-Age=${Math.floor(SESSION_TTL_MS / 1000)}`
     );
     return res.redirect("/admin");
   }
@@ -568,8 +608,93 @@ app.post("/admin/logout", (req, res) => {
   if (cookies[SESSION_COOKIE]) {
     adminSessions.delete(cookies[SESSION_COOKIE]);
   }
-  res.setHeader("Set-Cookie", `${SESSION_COOKIE}=; HttpOnly; Path=/admin; SameSite=Lax; Max-Age=0`);
+  res.setHeader("Set-Cookie", `${SESSION_COOKIE}=; HttpOnly; Path=/; SameSite=Lax; Max-Age=0`);
   return res.redirect("/admin/login");
+});
+
+// ---------- Yönetim REST API (READ / UPDATE / DELETE) ----------
+app.get("/api/admin/basvurular", requireAuth, (req, res) => {
+  res.setHeader("Cache-Control", "no-store");
+  const rows = queryAll("SELECT * FROM basvurular ORDER BY id DESC LIMIT 500");
+  return res.status(200).json({ ok: true, basvurular: rows });
+});
+
+function handleUpdateBasvuru(req, res, rid) {
+  res.setHeader("Cache-Control", "no-store");
+  if (!Number.isInteger(rid) || rid <= 0) {
+    return res.status(400).json({ ok: false, error: "Geçersiz kayıt numarası." });
+  }
+  const existing = queryAll("SELECT id, durum, admin_notu, okundu FROM basvurular WHERE id = ?", [rid])[0];
+  if (!existing) {
+    return res.status(404).json({ ok: false, error: "Başvuru bulunamadı." });
+  }
+
+  const body = req.body || {};
+  const nextDurum = Object.prototype.hasOwnProperty.call(BASVURU_DURUMLARI, body.durum)
+    ? body.durum
+    : existing.durum || "yeni";
+  const nextNot = body.admin_notu !== undefined
+    ? String(body.admin_notu || "").trim().slice(0, 1000)
+    : (existing.admin_notu || "");
+  const nextOkundu = nextDurum === "yeni"
+    ? (body.okundu ? 1 : 0)
+    : 1;
+  const updatedAt = nowIstanbul();
+
+  db.run(
+    "UPDATE basvurular SET durum = ?, admin_notu = ?, okundu = ?, guncelleme = ? WHERE id = ?",
+    [nextDurum, nextNot, nextOkundu, updatedAt, rid]
+  );
+  saveDb();
+  return res.status(200).json({ ok: true, id: rid, durum: nextDurum, admin_notu: nextNot, okundu: nextOkundu, guncelleme: updatedAt });
+}
+
+app.put("/api/admin/basvurular/:id", requireAuth, (req, res) => {
+  const rid = Number.parseInt(req.params.id, 10);
+  return handleUpdateBasvuru(req, res, rid);
+});
+
+app.post("/admin/guncelle", requireAuth, (req, res) => {
+  const rid = Number.parseInt(req.body && req.body.id, 10);
+  return handleUpdateBasvuru(req, res, rid);
+});
+
+app.post("/admin/okundu", requireAuth, (req, res) => {
+  res.setHeader("Cache-Control", "no-store");
+  const rid = Number.parseInt(req.body && req.body.id, 10);
+  if (!Number.isInteger(rid) || rid <= 0) {
+    return res.status(400).json({ ok: false });
+  }
+  db.run(
+    "UPDATE basvurular SET okundu = 1, durum = CASE WHEN durum = 'yeni' THEN 'inceleniyor' ELSE durum END, guncelleme = ? WHERE id = ?",
+    [nowIstanbul(), rid]
+  );
+  saveDb();
+  return res.status(200).json({ ok: true });
+});
+
+function handleDeleteBasvuru(req, res, rid) {
+  res.setHeader("Cache-Control", "no-store");
+  if (!Number.isInteger(rid) || rid <= 0) {
+    return res.status(400).json({ ok: false, error: "Geçersiz kayıt numarası." });
+  }
+  const existing = queryAll("SELECT id FROM basvurular WHERE id = ?", [rid])[0];
+  if (!existing) {
+    return res.status(404).json({ ok: false, error: "Başvuru bulunamadı." });
+  }
+  db.run("DELETE FROM basvurular WHERE id = ?", [rid]);
+  saveDb();
+  return res.status(200).json({ ok: true, deletedId: rid });
+}
+
+app.delete("/api/admin/basvurular/:id", requireAuth, (req, res) => {
+  const rid = Number.parseInt(req.params.id, 10);
+  return handleDeleteBasvuru(req, res, rid);
+});
+
+app.post("/admin/sil", requireAuth, (req, res) => {
+  const rid = Number.parseInt(req.body && req.body.id, 10);
+  return handleDeleteBasvuru(req, res, rid);
 });
 
 // ---------- Yönetim Paneli (/admin) ----------
@@ -581,24 +706,42 @@ app.get("/admin", requireAuth, (req, res) => {
   const items = rows
     .map((r) => {
       const isPasta = !!parsePastaMessage(r.mesaj);
+      const durumKey = Object.prototype.hasOwnProperty.call(BASVURU_DURUMLARI, r.durum) ? r.durum : (r.okundu ? "inceleniyor" : "yeni");
+      const durumLabel = BASVURU_DURUMLARI[durumKey];
       const yeni = r.okundu ? "" : '<span class="new">Yeni</span>';
       const turLabel = BASVURU_TURLERI[r.tur] || r.tur;
       const ilIlce = escapeHtml(r.il) + (r.ilce ? " / " + escapeHtml(r.ilce) : "");
-      const okunduBtn = r.okundu ? '<span class="read-ok">Okundu</span>' : `<button class="btn-mark" data-id="${r.id}">Okundu İşaretle</button>`;
-      return `<tr class="${r.okundu ? "" : "unread"}" data-kind="${isPasta ? "pasta" : "normal"}">
-<td class="col-id">#${r.id}<br>${yeni}</td>
-<td class="col-date">${escapeHtml(r.olusturma)}<br><span class="type-pill">${escapeHtml(turLabel)}</span></td>
+
+      const durumOpts = Object.entries(BASVURU_DURUMLARI)
+        .map(([k, v]) => `<option value="${k}"${k === durumKey ? " selected" : ""}>${escapeHtml(v)}</option>`)
+        .join("");
+
+      return `<tr class="${r.okundu ? "" : "unread"}" data-kind="${isPasta ? "pasta" : "normal"}" data-status="${durumKey}">
+<td class="col-id">#${r.id}<br>${yeni}<br><span class="st-badge st-${durumKey}">${escapeHtml(durumLabel)}</span></td>
+<td class="col-date">${escapeHtml(r.olusturma)}<br><span class="type-pill">${escapeHtml(turLabel)}</span>${r.guncelleme ? `<div class="upd-at">Güncelleme:<br>${escapeHtml(r.guncelleme)}</div>` : ""}</td>
 <td class="col-who"><b>${escapeHtml(r.ad_soyad)}</b>${r.firma ? `<br><span class="firma">${escapeHtml(r.firma)}</span>` : ""}<br><small>Vergi/TC: ${escapeHtml(r.vergi_no || "-")}</small>
   <div class="contact-mini"><a href="mailto:${escapeHtml(r.email)}">${escapeHtml(r.email)}</a><br><a href="tel:${escapeHtml(r.telefon)}">${escapeHtml(r.telefon)}</a></div>
   <div class="addr-mini"><b>${ilIlce}</b><br><small>${escapeHtml(r.adres)}</small></div>
 </td>
 <td class="col-msg">${renderAdminMessageCell(r.mesaj)}</td>
-<td class="col-act">${okunduBtn}</td></tr>`;
+<td class="col-act">
+  <div class="act-box" data-row-id="${r.id}">
+    <label class="act-lbl">Durum</label>
+    <select class="status-sel">${durumOpts}</select>
+    <label class="act-lbl">Yönetici Notu</label>
+    <textarea class="note-inp" rows="2" maxlength="1000" placeholder="Teklif / takip notu...">${escapeHtml(r.admin_notu || "")}</textarea>
+    <div class="act-btns">
+      <button type="button" class="btn-save" data-save-id="${r.id}">Kaydet</button>
+      <button type="button" class="btn-del" data-del-id="${r.id}">Sil</button>
+    </div>
+    <span class="row-feedback" aria-live="polite"></span>
+  </div>
+</td></tr>`;
     })
     .join("");
 
   const page = `<!doctype html><html lang="tr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Başvurular | Carma Pastacılık</title><link rel="icon" href="/img/carma-favicon.png?v=6" type="image/png">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yönetim Paneli | Carma Pastacılık</title><link rel="icon" href="/img/carma-favicon.png?v=12" type="image/png">
 <style>
 *{box-sizing:border-box}
 body{font:14px/1.5 system-ui,-apple-system,sans-serif;margin:0;background:#f4f5f7;color:#1a1a1d}
@@ -609,31 +752,45 @@ header{background:#c8102e;color:#fff;padding:14px 24px;display:flex;justify-cont
 .h-actions{display:flex;align-items:center;gap:10px}
 .h-btn{color:#fff;text-decoration:none;font-weight:600;font-size:13px;padding:7px 13px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:transparent;cursor:pointer}
 .h-btn:hover{background:#fff;color:#c8102e}
-main{padding:20px 24px;max-width:1460px;margin:0 auto}
+main{padding:20px 24px;max-width:1540px;margin:0 auto}
 .toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 .f-chip{padding:7px 14px;border-radius:999px;border:1px solid #d9d9e0;background:#fff;color:#333;font:600 13px system-ui,sans-serif;cursor:pointer}
 .f-chip.on{background:#c8102e;border-color:#c8102e;color:#fff}
 .table-wrap{overflow-x:auto;background:#fff;border-radius:14px;border:1px solid #e5e5eb;box-shadow:0 8px 24px -16px rgba(0,0,0,.2)}
-table.main-tbl{border-collapse:collapse;width:100%;min-width:960px}
+table.main-tbl{border-collapse:collapse;width:100%;min-width:1100px}
 table.main-tbl>thead>tr>th,table.main-tbl>tbody>tr>td{padding:14px 14px;border-bottom:1px solid #ececf1;text-align:left;vertical-align:top}
 table.main-tbl>thead>tr>th{background:#fafafa;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#555}
 tr.unread{background:#fff8f9}
 tr[hidden]{display:none}
-.col-id{width:70px;font-weight:700}
-.col-date{width:155px;font-size:13px}
-.col-who{width:265px}
-.col-act{width:130px;text-align:right}
+.col-id{width:102px;font-weight:700}
+.col-date{width:150px;font-size:13px}
+.col-who{width:245px}
+.col-act{width:230px}
 .new{display:inline-block;margin-top:4px;background:#c8102e;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700}
+.st-badge{display:inline-block;margin-top:6px;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:700;white-space:nowrap}
+.st-yeni{background:#fdecef;color:#a80d26}
+.st-inceleniyor{background:#fff3cd;color:#856404}
+.st-teklif_verildi{background:#e0ecff;color:#1d4ed8}
+.st-tamamlandi{background:#e7f6ec;color:#11602d}
 .type-pill{display:inline-block;margin-top:5px;background:#eef0f4;color:#333;border-radius:6px;padding:2px 7px;font-size:11px;font-weight:600}
+.upd-at{margin-top:8px;font-size:11.5px;color:#666}
 .firma{font-weight:600;color:#444}
 .contact-mini,.addr-mini{margin-top:8px;padding-top:8px;border-top:1px dashed #e6e6ec;font-size:13px}
 .contact-mini a{color:#c8102e;text-decoration:none}
 .contact-mini a:hover{text-decoration:underline}
 small{color:#666}
-.btn-mark{cursor:pointer;padding:7px 11px;border:1.5px solid #c8102e;background:#fff;color:#c8102e;border-radius:8px;font-weight:600;font-size:12px}
-.btn-mark:hover{background:#c8102e;color:#fff}
-.read-ok{color:#157347;font-size:12px;font-weight:700}
 .msg-plain{white-space:pre-wrap;font-size:13.5px;color:#222}
+/* İşlem Kutusu */
+.act-box{display:flex;flex-direction:column;gap:6px;background:#fafafa;border:1px solid #e7e7ee;border-radius:10px;padding:10px}
+.act-lbl{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:#555}
+.status-sel,.note-inp{width:100%;font:inherit;font-size:12.5px;padding:6px 8px;border:1px solid #d5d5de;border-radius:8px;background:#fff;color:#1a1a1d}
+.note-inp{resize:vertical;min-height:54px}
+.act-btns{display:flex;gap:6px;margin-top:2px}
+.btn-save{flex:1;cursor:pointer;padding:7px 10px;border:0;background:#c8102e;color:#fff;border-radius:8px;font-weight:700;font-size:12px}
+.btn-save:hover{background:#9b0d24}
+.btn-del{cursor:pointer;padding:7px 10px;border:1px solid #dc3545;background:#fff;color:#dc3545;border-radius:8px;font-weight:700;font-size:12px}
+.btn-del:hover{background:#dc3545;color:#fff}
+.row-feedback{font-size:11.5px;font-weight:700;min-height:16px;color:#11602d}
 /* Pasta Tasarla Yapısal Görünüm */
 .pasta-order-box{background:#fcfcfd;border:1px solid #e6e6ee;border-radius:12px;padding:12px 14px}
 .pasta-order-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}
@@ -656,7 +813,7 @@ small{color:#666}
 </style></head><body>
 <header>
   <div class="h-left">
-    <h1>Carma Pastacılık · Yönetim</h1>
+    <h1>Carma Pastacılık · Yönetim Paneli</h1>
     <span class="h-stats">Toplam: ${rows.length} · Okunmamış: ${unreadCount} · Pasta Tasarla: ${pastaCount}</span>
   </div>
   <div class="h-actions">
@@ -668,31 +825,81 @@ small{color:#666}
 <main>
   <div class="toolbar">
     <button class="f-chip on" type="button" data-f="all">Tümü (${rows.length})</button>
-    <button class="f-chip" type="button" data-f="pasta">Pasta Tasarla Talepleri (${pastaCount})</button>
+    <button class="f-chip" type="button" data-f="pasta">Pasta Tasarla (${pastaCount})</button>
     <button class="f-chip" type="button" data-f="normal">Diğer Başvurular (${rows.length - pastaCount})</button>
-    <button class="f-chip" type="button" data-f="unread">Sadece Okunmamış (${unreadCount})</button>
+    <button class="f-chip" type="button" data-f="unread">Okunmamış (${unreadCount})</button>
+    <button class="f-chip" type="button" data-f="st:yeni">Durum: Yeni</button>
+    <button class="f-chip" type="button" data-f="st:inceleniyor">İnceleniyor</button>
+    <button class="f-chip" type="button" data-f="st:teklif_verildi">Teklif Verildi</button>
+    <button class="f-chip" type="button" data-f="st:tamamlandi">Tamamlandı</button>
   </div>
   <div class="table-wrap">
     <table class="main-tbl">
-      <thead><tr><th>#</th><th>Tarih &amp; Tür</th><th>Kişi / Firma / İletişim</th><th>Talep İçeriği &amp; Ürünler</th><th>Durum</th></tr></thead>
+      <thead><tr><th># / Durum</th><th>Tarih &amp; Tür</th><th>Kişi / Firma / İletişim</th><th>Talep İçeriği &amp; Ürünler</th><th>Güncelle / Sil</th></tr></thead>
       <tbody>${items || '<tr><td colspan="5">Henüz başvuru yok.</td></tr>'}</tbody>
     </table>
   </div>
 </main>
 <script>
-document.querySelectorAll('button[data-id]').forEach(function(b){
-  b.addEventListener('click', async function(){
-    await fetch('/admin/okundu',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:b.dataset.id})});
-    location.reload();
+document.querySelectorAll('button[data-save-id]').forEach(function(btn){
+  btn.addEventListener('click', async function(){
+    var id = btn.getAttribute('data-save-id');
+    var box = btn.closest('.act-box');
+    var sel = box.querySelector('.status-sel');
+    var note = box.querySelector('.note-inp');
+    var fb = box.querySelector('.row-feedback');
+    btn.disabled = true;
+    fb.textContent = 'Kaydediliyor...';
+    try {
+      var r = await fetch('/api/admin/basvurular/' + encodeURIComponent(id), {
+        method: 'PUT',
+        headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ durum: sel.value, admin_notu: note.value, okundu: sel.value !== 'yeni' })
+      });
+      var j = await r.json();
+      if (j.ok) {
+        fb.textContent = 'Kaydedildi ✓';
+        setTimeout(function(){ location.reload(); }, 450);
+      } else {
+        fb.textContent = j.error || 'Hata oluştu';
+        btn.disabled = false;
+      }
+    } catch (e) {
+      fb.textContent = 'Bağlantı hatası';
+      btn.disabled = false;
+    }
   });
 });
+
+document.querySelectorAll('button[data-del-id]').forEach(function(btn){
+  btn.addEventListener('click', async function(){
+    var id = btn.getAttribute('data-del-id');
+    if (!confirm('#' + id + ' numaralı başvuruyu kalıcı olarak silmek istediğinize emin misiniz?')) return;
+    btn.disabled = true;
+    try {
+      var r = await fetch('/api/admin/basvurular/' + encodeURIComponent(id), { method: 'DELETE' });
+      var j = await r.json();
+      if (j.ok) {
+        location.reload();
+      } else {
+        alert(j.error || 'Silme işlemi başarısız oldu.');
+        btn.disabled = false;
+      }
+    } catch (e) {
+      alert('Sunucuya ulaşılamadı.');
+      btn.disabled = false;
+    }
+  });
+});
+
 document.querySelectorAll('.f-chip').forEach(function(btn){
   btn.addEventListener('click', function(){
     document.querySelectorAll('.f-chip').forEach(function(c){c.classList.toggle('on', c===btn);});
     var f = btn.dataset.f;
     document.querySelectorAll('table.main-tbl>tbody>tr[data-kind]').forEach(function(tr){
-      if(f==='all') tr.hidden = false;
-      else if(f==='unread') tr.hidden = !tr.classList.contains('unread');
+      if (f === 'all') tr.hidden = false;
+      else if (f === 'unread') tr.hidden = !tr.classList.contains('unread');
+      else if (f.indexOf('st:') === 0) tr.hidden = tr.dataset.status !== f.slice(3);
       else tr.hidden = tr.dataset.kind !== f;
     });
   });
@@ -707,21 +914,10 @@ document.querySelectorAll('.f-chip').forEach(function(btn){
   res.status(200).type("text/html; charset=utf-8").send(page);
 });
 
-app.post("/admin/okundu", requireAuth, (req, res) => {
-  res.setHeader("Cache-Control", "no-store");
-  const rid = Number.parseInt(req.body && req.body.id, 10);
-  if (!Number.isInteger(rid) || rid <= 0) {
-    return res.status(400).json({ ok: false });
-  }
-  db.run("UPDATE basvurular SET okundu = 1 WHERE id = ?", [rid]);
-  saveDb();
-  return res.status(200).json({ ok: true });
-});
-
 app.get("/admin/export.csv", requireAuth, (req, res) => {
   const cols = [
-    "id", "olusturma", "tur", "ad_soyad", "firma", "vergi_no",
-    "email", "telefon", "il", "ilce", "adres", "mesaj", "okundu",
+    "id", "olusturma", "tur", "durum", "ad_soyad", "firma", "vergi_no",
+    "email", "telefon", "il", "ilce", "adres", "mesaj", "admin_notu", "guncelleme", "okundu",
   ];
   const rows = queryAll("SELECT * FROM basvurular ORDER BY id DESC");
   const lines = [cols.join(",")];
@@ -734,6 +930,26 @@ app.get("/admin/export.csv", requireAuth, (req, res) => {
   res.status(200).type("text/csv; charset=utf-8").send(csvBody);
 });
 
+// Eski .html uzantılı URL'leri kalıcı olarak temiz URL'lere yönlendir (301)
+const HTML_REDIRECTS = {
+  "/index.html": "/",
+  "/urunlerimiz.html": "/urunlerimiz",
+  "/hakkimizda.html": "/hakkimizda",
+  "/tedarikcilerimiz.html": "/tedarikcilerimiz",
+  "/iletisim.html": "/iletisim",
+  "/pasta-tasarla.html": "/pasta-tasarla",
+  "/cerez-politikasi.html": "/cerez-politikasi",
+  "/kvkk.html": "/kvkk",
+};
+app.use((req, res, next) => {
+  if (req.method === "GET" && Object.prototype.hasOwnProperty.call(HTML_REDIRECTS, req.path)) {
+    const qsIdx = req.originalUrl.indexOf("?");
+    const qs = qsIdx !== -1 ? req.originalUrl.slice(qsIdx) : "";
+    return res.redirect(301, HTML_REDIRECTS[req.path] + qs);
+  }
+  return next();
+});
+
 // Temiz sayfa rotaları
 for (const [routePath, fileName] of Object.entries(ROUTES)) {
   app.get(routePath, (req, res) => {
@@ -741,6 +957,12 @@ for (const [routePath, fileName] of Object.entries(ROUTES)) {
     res.sendFile(path.join(PUBLIC_DIR, fileName));
   });
 }
+
+// Ürün kataloğu alt rotaları (/urunlerimiz/cikolata-urunleri ve /urunlerimiz/cikolata-urunleri/kuvertur-cesitleri)
+app.get(["/urunlerimiz/:kategori", "/urunlerimiz/:kategori/:urun"], (req, res) => {
+  res.setHeader("Cache-Control", "no-store");
+  res.sendFile(path.join(PUBLIC_DIR, "urunlerimiz.html"));
+});
 
 // Statik dosyalar
 app.use(
@@ -759,7 +981,7 @@ app.use(
 
 // 404 yönetimi
 app.use((req, res) => {
-  if (req.method === "POST" || req.path.startsWith("/api/")) {
+  if (req.method !== "GET" || req.path.startsWith("/api/")) {
     return res.status(404).set("Cache-Control", "no-store").json({ ok: false, error: "Bulunamadı" });
   }
   const notFoundPath = path.join(PUBLIC_DIR, "404.html");

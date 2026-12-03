@@ -223,6 +223,7 @@
   var nextCakeId = 1;
   var listMode = "active"; // "active" | "batch"
   var excludedProdKeys = {}; // "slug::urun::miktar" -> true
+  var collapsedGroups = {};
   var activeFilter = "all";
   var recSearchQuery = "";
   var catalogBySlug = {};
@@ -234,11 +235,13 @@
   var summaryList = document.getElementById("summary-list");
   var chefTipText = document.getElementById("chef-tip-text");
   var recCountBadge = document.getElementById("rec-count-badge");
+  var bakeryRecCountEl = document.getElementById("bakery-rec-count");
   var recMeta = document.getElementById("rec-meta");
   var recGroupsEl = document.getElementById("rec-groups");
   var recTitleEl = document.getElementById("rec-title");
   var recEyebrowEl = document.getElementById("rec-eyebrow");
   var recSearchEl = document.getElementById("rec-search");
+  var toggleAllCollapseBtn = document.getElementById("btn-toggle-all-collapse");
   var bakeryItemsEl = document.getElementById("bakery-items");
   var batchCountEl = document.getElementById("batch-count");
   var modeActiveBtn = document.getElementById("mode-active");
@@ -731,6 +734,7 @@
     });
 
     if (recCountBadge) recCountBadge.textContent = String(totalProducts);
+    if (bakeryRecCountEl) bakeryRecCountEl.textContent = String(totalProducts);
     if (recMeta) {
       recMeta.textContent = currentGroups.length + " grup · " + totalProducts + " stok ürünü (" + selectedProducts + " seçili)";
     }
@@ -755,14 +759,17 @@
 
       var groupSelectedCount = visibleProducts.filter(function (p) { return !excludedProdKeys[p.key]; }).length;
 
+      var isCollapsed = !!collapsedGroups[grp.slug];
       var sec = document.createElement("div");
-      sec.className = "rec-group" + (groupSelectedCount === 0 ? " group-empty-print" : "");
+      sec.className = "rec-group" + (groupSelectedCount === 0 ? " group-empty-print" : "") + (isCollapsed ? " is-collapsed" : "");
 
       var head = document.createElement("div");
       head.className = "rec-group-head";
 
       var titleWrap = document.createElement("div");
       titleWrap.className = "rec-group-title";
+      titleWrap.setAttribute("data-collapse-group", grp.slug);
+      titleWrap.title = isCollapsed ? "Grubu genişletmek için tıklayın" : "Grubu küçültmek için tıklayın";
       var h3 = document.createElement("h3");
       h3.textContent = grp.title;
       titleWrap.appendChild(h3);
@@ -787,8 +794,15 @@
       toggleBtn.className = "mini-btn";
       toggleBtn.textContent = groupSelectedCount === visibleProducts.length ? "Grubu Kaldır" : "Grubu Seç";
       toggleBtn.setAttribute("data-toggle-group", grp.slug);
+      var collapseBtn = document.createElement("button");
+      collapseBtn.type = "button";
+      collapseBtn.className = "mini-btn collapse-btn";
+      collapseBtn.textContent = isCollapsed ? "Genişlet" : "Küçült";
+      collapseBtn.setAttribute("data-collapse-group", grp.slug);
+      collapseBtn.setAttribute("aria-expanded", isCollapsed ? "false" : "true");
       acts.appendChild(cnt);
       acts.appendChild(toggleBtn);
+      acts.appendChild(collapseBtn);
 
       head.appendChild(titleWrap);
       head.appendChild(acts);
@@ -856,6 +870,10 @@
       recGroupsEl.appendChild(sec);
     });
 
+    if (toggleAllCollapseBtn) {
+      var allCol = currentGroups.length > 0 && currentGroups.every(function (g) { return !!collapsedGroups[g.slug]; });
+      toggleAllCollapseBtn.textContent = allCol ? "Tümünü Genişlet" : "Tümünü Küçült";
+    }
     if (renderedGroups === 0) {
       var empty = document.createElement("p");
       empty.className = "lead";
@@ -1021,6 +1039,16 @@
         return;
       }
 
+      // 4b. Grup başlığına veya Küçült/Genişlet butonuna tıklama
+      var colEl = target.closest("[data-collapse-group]");
+      if (colEl) {
+        var cSlug = colEl.getAttribute("data-collapse-group");
+        if (collapsedGroups[cSlug]) delete collapsedGroups[cSlug];
+        else collapsedGroups[cSlug] = true;
+        renderRecommendations();
+        return;
+      }
+
       // 5. Fırın listesi kart aksiyonları
       var btnEl = target.closest("button");
       if (!btnEl) return;
@@ -1132,6 +1160,14 @@
         document.querySelectorAll(".preset-btn").forEach(function (b) { b.classList.remove("on"); });
         renderAll();
         showToast("Aktif pasta tasarımı sıfırlandı.");
+      } else if (btnEl.id === "btn-toggle-all-collapse") {
+        var allCurrentlyCollapsed = currentGroups.length > 0 && currentGroups.every(function (g) { return !!collapsedGroups[g.slug]; });
+        if (allCurrentlyCollapsed) {
+          collapsedGroups = {};
+        } else {
+          currentGroups.forEach(function (g) { collapsedGroups[g.slug] = true; });
+        }
+        renderRecommendations();
       } else if (btnEl.id === "btn-select-all") {
         excludedProdKeys = {};
         renderRecommendations();
@@ -1150,7 +1186,7 @@
         }
         var text = buildShareText();
         try { sessionStorage.setItem("carma_pasta_teklif", text); } catch (e) {}
-        window.location.href = "iletisim.html?kaynak=pasta-tasarla&tur=musteri#basvuru";
+        window.location.href = "/iletisim?kaynak=pasta-tasarla&tur=musteri#basvuru";
       } else if (btnEl.id === "btn-kopyala") {
         var copyText = buildShareText();
         if (navigator.clipboard && navigator.clipboard.writeText) {
