@@ -4,12 +4,12 @@
     "title": "Pastacılık Ürünleri",
     "short": "Miksler, kaplama sosları, dolgular, kremalar, şuruplar, şeker hamurları",
     "desc": "Kek ve kurabiye miksleri, kaplama sosları, jöleler, dolgu çeşitleri, krem şanti, pastacılık kremaları, şuruplar, şeker hamurları ve yardımcı hammaddeler.",
-    "img": "img/urunler/cat-pastacilik-urunleri.jpg",
+    "img": "img/urunler/cat-pastacilik-urunleri.jpg?v=13",
     "items": [
       {
         "slug": "kek-ve-kurabiye-miksleri",
         "title": "Kek ve Kurabiye Miksleri",
-        "img": "img/urunler/kek-ve-kurabiye-miksleri.jpg",
+        "img": "img/urunler/kek-ve-kurabiye-miksleri.jpg?v=13",
         "urunler": [
           {
             "urun": "FO Koyu Kakaolu Kadife Kek Karışımı",
@@ -126,7 +126,7 @@
       {
         "slug": "kaplama-soslari-joleler",
         "title": "Kaplama Sosları - Jöleler",
-        "img": "img/urunler/kaplama-soslari-joleler.jpg",
+        "img": "img/urunler/kaplama-soslari-joleler.jpg?v=13",
         "urunler": [
           {
             "urun": "Dekojel Sade Sıcak Pasta Jeli",
@@ -278,7 +278,7 @@
       {
         "slug": "dolgu-cesitleri",
         "title": "Dolgu Çeşitleri",
-        "img": "img/urunler/dolgu-cesitleri.jpg",
+        "img": "img/urunler/dolgu-cesitleri.jpg?v=13",
         "urunler": [
           {
             "urun": "Doğaltat Tarçınlı Elma Dolgu",
@@ -405,7 +405,7 @@
       {
         "slug": "krem-santi-pastacilik-kremasi",
         "title": "Krem Şanti - Pastacılık Kreması",
-        "img": "img/urunler/krem-santi-pastacilik-kremasi.jpg",
+        "img": "img/urunler/krem-santi-pastacilik-kremasi.jpg?v=13",
         "urunler": [
           {
             "urun": "Bianca Şekersiz Şanti",
@@ -512,7 +512,7 @@
       {
         "slug": "seker-hamurlari",
         "title": "Şeker Hamurları",
-        "img": "img/urunler/seker-hamurlari.jpg",
+        "img": "img/urunler/seker-hamurlari.jpg?v=13",
         "urunler": [
           {
             "urun": "Dr. Paste Şeker Hamuru Yeşil",
@@ -604,7 +604,7 @@
       {
         "slug": "topping-soslar",
         "title": "Topping Soslar",
-        "img": "img/urunler/topping-soslar.jpg",
+        "img": "img/urunler/topping-soslar.jpg?v=13",
         "urunler": [
           {
             "urun": "Ovalette Muz Aromalı Sos Meyve Özü",
@@ -641,7 +641,7 @@
       {
         "slug": "ozel-pastacilik-cesitleri",
         "title": "Özel Pastacılık Çeşitleri",
-        "img": "img/urunler/ozel-pastacilik-cesitleri.jpg",
+        "img": "img/urunler/ozel-pastacilik-cesitleri.jpg?v=13",
         "urunler": [
           {
             "urun": "FO Trileçe Toz Kek Karışımı",
@@ -773,7 +773,7 @@
       {
         "slug": "kokteyl-suruplari",
         "title": "Kokteyl ve Kahve Şurupları",
-        "img": "img/urunler/kokteyl-suruplari.jpg",
+        "img": "img/urunler/kokteyl-suruplari.jpg?v=13",
         "urunler": [
           {
             "urun": "FO Akçaağaç Aromalı Kokteyl Şurubu",
@@ -870,7 +870,7 @@
       {
         "slug": "yardimci-hammaddeler",
         "title": "Yardımcı Hammaddeler & Temel Gıda",
-        "img": "img/urunler/cat-pastacilik-urunleri.jpg",
+        "img": "img/urunler/cat-pastacilik-urunleri.jpg?v=13",
         "urunler": [
           {
             "urun": "Alba Yağ",
@@ -1136,12 +1136,12 @@
     "title": "Çikolata Ürünleri",
     "short": "Kuvertür, pul & damla çikolata, pralin, kakao, kokolin, soslar",
     "desc": "Kuvertür çeşitleri, pul ve damla çikolatalar, mat fıstık pikola, pralin, toz kakao, konfiseri kokolin, waffle sos ve özel dolgular.",
-    "img": "img/urunler/cat-cikolata-urunleri.jpg",
+    "img": "img/urunler/cat-cikolata-urunleri.jpg?v=13",
     "items": [
       {
         "slug": "kuvertur-cesitleri",
         "title": "Kuvertür Çeşitleri",
-        "img": "img/urunler/kuvertur-cesitleri.jpg",
+        "img": "img/urunler/kuvertur-cesitleri.jpg?v=13",
         "urunler": [
           {
             "urun": "Altınmarka Kakao Yağı",
@@ -1208,7 +1208,7 @@
       {
         "slug": "pul-cikolata-cesitleri",
         "title": "Pul Çikolata Çeşitleri",
-        "img": "img/urunler/pul-cikolata-cesitleri.jpg",
+        "img": "img/urunler/pul-cikolata-cesitleri.jpg?v=13",
         "urunler": [
           {
             "urun": "ALT247 Altınmarka Sütlü Pul Çikolata",
@@ -1330,7 +1330,7 @@
       {
         "slug": "mat-fistik-pikola",
         "title": "Mat Fıstık - Pikola",
-        "img": "img/urunler/mat-fistik-pikola.jpg",
+        "img": "img/urunler/mat-fistik-pikola.jpg?v=13",
         "urunler": [
           {
             "urun": "Alba Altın Pirinç Patlağı",
@@ -1407,7 +1407,7 @@
       {
         "slug": "damla-parca-cikolata",
         "title": "Damla - Parça Çikolata",
-        "img": "img/urunler/damla-parca-cikolata.jpg",
+        "img": "img/urunler/damla-parca-cikolata.jpg?v=13",
         "urunler": [
           {
             "urun": "Alba Bitter Damla Çikolata Kokolin",
@@ -1494,7 +1494,7 @@
       {
         "slug": "pralin-cesitleri",
         "title": "Pralin Çeşitleri",
-        "img": "img/urunler/pralin-cesitleri.jpg",
+        "img": "img/urunler/pralin-cesitleri.jpg?v=13",
         "urunler": [
           {
             "urun": "Cake's City Bakestable Pralin",
@@ -1561,7 +1561,7 @@
       {
         "slug": "toz-kakao",
         "title": "Toz Kakao",
-        "img": "img/urunler/toz-kakao.jpg",
+        "img": "img/urunler/toz-kakao.jpg?v=13",
         "urunler": [
           {
             "urun": "Altınmarka Toz Kakao",
@@ -1593,7 +1593,7 @@
       {
         "slug": "konfiseri-kokolin",
         "title": "Konfiseri Kokolin",
-        "img": "img/urunler/konfiseri-kokolin.jpg",
+        "img": "img/urunler/konfiseri-kokolin.jpg?v=13",
         "urunler": [
           {
             "urun": "Ovalette Bitter Konfiseri",
@@ -1630,7 +1630,7 @@
       {
         "slug": "waffle-sos",
         "title": "Waffle Sos",
-        "img": "img/urunler/waffle-sos.jpg",
+        "img": "img/urunler/waffle-sos.jpg?v=13",
         "urunler": [
           {
             "urun": "Callei Extra Beyaz Waffle / Beyaz Krema",
@@ -1762,7 +1762,7 @@
       {
         "slug": "special-cikolata-dolgu",
         "title": "Special Çikolata Dolgu",
-        "img": "img/urunler/special-cikolata-dolgu.jpg",
+        "img": "img/urunler/special-cikolata-dolgu.jpg?v=13",
         "urunler": [
           {
             "urun": "Ovalette Çikolatalı Dolgu Kreması",
@@ -1789,7 +1789,7 @@
       {
         "slug": "lokum-dolgu-cesitleri",
         "title": "Lokum Dolgu Çeşitleri",
-        "img": "img/urunler/lokum-dolgu-cesitleri.jpg",
+        "img": "img/urunler/lokum-dolgu-cesitleri.jpg?v=13",
         "urunler": []
       }
     ]
@@ -1799,12 +1799,12 @@
     "title": "Un - Ekmek Geliştiriciler",
     "short": "Ekmek miksleri, hamur, kruvasan, pizza & tortilla geliştiriciler",
     "desc": "Ekmek miksleri, premium miksler, ekmek, sandviç, kruvasan, pizza, donuk hamur ve tortilla geliştiricileri, malt unu, gluten ve yardımcı ürünler.",
-    "img": "img/urunler/cat-un-ekmek-gelistiriciler.jpg",
+    "img": "img/urunler/cat-un-ekmek-gelistiriciler.jpg?v=13",
     "items": [
       {
         "slug": "ekmek-miksleri",
         "title": "Ekmek Miksleri",
-        "img": "img/urunler/ekmek-miksleri.jpg",
+        "img": "img/urunler/ekmek-miksleri.jpg?v=13",
         "urunler": [
           {
             "urun": "OVA 1 Un",
@@ -1816,13 +1816,13 @@
       {
         "slug": "premium-ekmek-miksleri",
         "title": "Premium Ekmek Miksleri",
-        "img": "img/urunler/premium-ekmek-miksleri.jpg",
+        "img": "img/urunler/premium-ekmek-miksleri.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "ekmek-gelistiricileri",
         "title": "Ekmek Geliştiricileri",
-        "img": "img/urunler/ekmek-gelistiricileri.jpg",
+        "img": "img/urunler/ekmek-gelistiricileri.jpg?v=13",
         "urunler": [
           {
             "urun": "Vizyon Poğaça-Açma-Simit İçin Enzim Karışımı",
@@ -1839,25 +1839,25 @@
       {
         "slug": "sand-hambur-ekmek-gelistiriciler",
         "title": "Sand-Hambur Ekmek Geliştiriciler",
-        "img": "img/urunler/sand-hambur-ekmek-gelistiriciler.jpg",
+        "img": "img/urunler/sand-hambur-ekmek-gelistiriciler.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "kruvasan-gelistirici",
         "title": "Kruvasan Geliştirici",
-        "img": "img/urunler/kruvasan-gelistirici.jpg",
+        "img": "img/urunler/kruvasan-gelistirici.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "pizza-gelistirici",
         "title": "Pizza Geliştirici",
-        "img": "img/urunler/pizza-gelistirici.jpg",
+        "img": "img/urunler/pizza-gelistirici.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "donuk-hamur-gelistirici",
         "title": "Donuk Hamur Geliştirici",
-        "img": "img/urunler/donuk-hamur-gelistirici.jpg",
+        "img": "img/urunler/donuk-hamur-gelistirici.jpg?v=13",
         "urunler": [
           {
             "urun": "Vizyon 4000D Dondurulmuş Hamur Geliştirici",
@@ -1869,13 +1869,13 @@
       {
         "slug": "tortilla-gelistirici",
         "title": "Tortilla Geliştirici",
-        "img": "img/urunler/tortilla-gelistirici.jpg",
+        "img": "img/urunler/tortilla-gelistirici.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "malt-unu",
         "title": "Malt Unu",
-        "img": "img/urunler/malt-unu.jpg",
+        "img": "img/urunler/malt-unu.jpg?v=13",
         "urunler": [
           {
             "urun": "Vizyon Malt Unu",
@@ -1887,19 +1887,19 @@
       {
         "slug": "gluten",
         "title": "Gluten",
-        "img": "img/urunler/gluten.jpg",
+        "img": "img/urunler/gluten.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "kalsiyum-propiyonat",
         "title": "Kalsiyum Propiyonat",
-        "img": "img/urunler/kalsiyum-propiyonat.jpg",
+        "img": "img/urunler/kalsiyum-propiyonat.jpg?v=13",
         "urunler": []
       },
       {
         "slug": "topping",
         "title": "Topping",
-        "img": "img/urunler/topping.jpg",
+        "img": "img/urunler/topping.jpg?v=13",
         "urunler": [
           {
             "urun": "Vizyon Simit Kaplama Sosu",
@@ -1925,12 +1925,12 @@
     "title": "Kuruyemiş",
     "short": "Fındık, Antep fıstığı, badem, ceviz, kuru üzüm, Hindistan cevizi",
     "desc": "Pastacılık ve unlu mamuller için seçkin fındık, Antep fıstığı, badem, kuru üzüm, Hindistan cevizi, yer fıstığı ve ay çekirdek içi.",
-    "img": "img/urunler/cat-kuruyemis.jpg",
+    "img": "img/urunler/cat-kuruyemis.jpg?v=13",
     "items": [
       {
         "slug": "findik",
         "title": "Fındık",
-        "img": "img/urunler/findik.jpg",
+        "img": "img/urunler/findik.jpg?v=13",
         "urunler": [
           {
             "urun": "File Fındık",
@@ -1962,7 +1962,7 @@
       {
         "slug": "antep-fistigi",
         "title": "Antep Fıstığı",
-        "img": "img/urunler/antep-fistigi.jpg",
+        "img": "img/urunler/antep-fistigi.jpg?v=13",
         "urunler": [
           {
             "urun": "Antep Fıstık File",
@@ -1989,7 +1989,7 @@
       {
         "slug": "badem",
         "title": "Badem",
-        "img": "img/urunler/badem.jpg",
+        "img": "img/urunler/badem.jpg?v=13",
         "urunler": [
           {
             "urun": "Badem İçi",
@@ -2021,7 +2021,7 @@
       {
         "slug": "kuru-uzum",
         "title": "Kuru Üzüm",
-        "img": "img/urunler/kuru-uzum.jpg",
+        "img": "img/urunler/kuru-uzum.jpg?v=13",
         "urunler": [
           {
             "urun": "Kuru Üzüm",
@@ -2038,7 +2038,7 @@
       {
         "slug": "hindistan-cevizi",
         "title": "Hindistan Cevizi",
-        "img": "img/urunler/hindistan-cevizi.jpg",
+        "img": "img/urunler/hindistan-cevizi.jpg?v=13",
         "urunler": [
           {
             "urun": "Hindistan Cevizi Yağlı",
@@ -2050,7 +2050,7 @@
       {
         "slug": "yer-fistigi",
         "title": "Yer Fıstığı",
-        "img": "img/urunler/yer-fistigi.jpg",
+        "img": "img/urunler/yer-fistigi.jpg?v=13",
         "urunler": [
           {
             "urun": "Yer Fıstık File",
@@ -2082,7 +2082,7 @@
       {
         "slug": "ay-cekirdek-ici",
         "title": "Ay Çekirdek İçi",
-        "img": "img/urunler/ay-cekirdek-ici.jpg",
+        "img": "img/urunler/ay-cekirdek-ici.jpg?v=13",
         "urunler": [
           {
             "urun": "Ayçekirdek İçi",
@@ -2094,7 +2094,7 @@
       {
         "slug": "ceviz",
         "title": "Ceviz",
-        "img": "img/urunler/cat-kuruyemis.jpg",
+        "img": "img/urunler/cat-kuruyemis.jpg?v=13",
         "urunler": [
           {
             "urun": "Ceviz İçi Naturel",
@@ -2135,12 +2135,12 @@
     "title": "Tartolet ve Bisküviler",
     "short": "Tartolet, Oreo ve Lotus bisküvi çeşitleri",
     "desc": "Hızlı ve standart sunumlar için hazır tartolet tabanları, Oreo ve Lotus bisküvi çeşitleri.",
-    "img": "img/urunler/cat-tartolet-ve-biskuviler.jpg",
+    "img": "img/urunler/cat-tartolet-ve-biskuviler.jpg?v=13",
     "items": [
       {
         "slug": "tartolet",
         "title": "Tartolet",
-        "img": "img/urunler/tartolet.jpg",
+        "img": "img/urunler/tartolet.jpg?v=13",
         "urunler": [
           {
             "urun": "Dondurma Külahı Kornet",
@@ -2182,7 +2182,7 @@
       {
         "slug": "oreo",
         "title": "Oreo",
-        "img": "img/urunler/oreo.jpg",
+        "img": "img/urunler/oreo.jpg?v=13",
         "urunler": [
           {
             "urun": "Eti Fit Bisküvi Tozu",
@@ -2219,7 +2219,7 @@
       {
         "slug": "lotus",
         "title": "Lotus",
-        "img": "img/urunler/lotus.jpg",
+        "img": "img/urunler/lotus.jpg?v=13",
         "urunler": [
           {
             "urun": "Karamel Aromalı Bisküvi",
@@ -2295,12 +2295,12 @@
     "title": "Krokan",
     "short": "Klasik krokan ve krokan lüks çeşitleri",
     "desc": "Pasta, dondurma ve tatlı süslemeleri için çıtır klasik krokan ve krokan lüks çeşitleri.",
-    "img": "img/urunler/cat-krokan.jpg",
+    "img": "img/urunler/cat-krokan.jpg?v=13",
     "items": [
       {
         "slug": "krokan-klasik",
         "title": "Krokan",
-        "img": "img/urunler/krokan-klasik.jpg",
+        "img": "img/urunler/krokan-klasik.jpg?v=13",
         "urunler": [
           {
             "urun": "Karışık Krokan",
@@ -2312,7 +2312,7 @@
       {
         "slug": "krokan-luks",
         "title": "Krokan Lüks",
-        "img": "img/urunler/krokan-luks.jpg",
+        "img": "img/urunler/krokan-luks.jpg?v=13",
         "urunler": [
           {
             "urun": "Karışık Krokan Lüks",
@@ -2328,12 +2328,12 @@
     "title": "Konserve Çeşitleri",
     "short": "Armut, şeftali, vişne, kiraz, kestane konserve ve donuk meyveler",
     "desc": "Pasta dolguları, tartlar ve tatlı sunumları için armut, şeftali, vişne, kiraz ve kestane konserveleri.",
-    "img": "img/urunler/cat-konserve-cesitleri.jpg",
+    "img": "img/urunler/cat-konserve-cesitleri.jpg?v=13",
     "items": [
       {
         "slug": "armut-konserve",
         "title": "Armut Konserve",
-        "img": "img/urunler/armut-konserve.jpg",
+        "img": "img/urunler/armut-konserve.jpg?v=13",
         "urunler": [
           {
             "urun": "Furisan Armut Konserve",
@@ -2345,7 +2345,7 @@
       {
         "slug": "seftali-konserve",
         "title": "Şeftali Konserve",
-        "img": "img/urunler/seftali-konserve.jpg",
+        "img": "img/urunler/seftali-konserve.jpg?v=13",
         "urunler": [
           {
             "urun": "Furisan Şeftali Konserve",
@@ -2357,7 +2357,7 @@
       {
         "slug": "visne-konserve",
         "title": "Vişne Konserve",
-        "img": "img/urunler/visne-konserve.jpg",
+        "img": "img/urunler/visne-konserve.jpg?v=13",
         "urunler": [
           {
             "urun": "Furisan Vişne Konserve",
@@ -2374,7 +2374,7 @@
       {
         "slug": "kiraz-konserve",
         "title": "Kiraz Konserve",
-        "img": "img/urunler/kiraz-konserve.jpg",
+        "img": "img/urunler/kiraz-konserve.jpg?v=13",
         "urunler": [
           {
             "urun": "Ananas Konserve",
@@ -2406,7 +2406,7 @@
       {
         "slug": "kestane-konserve",
         "title": "Kestane Konserve",
-        "img": "img/urunler/kestane-konserve.jpg",
+        "img": "img/urunler/kestane-konserve.jpg?v=13",
         "urunler": [
           {
             "urun": "Furisan Bütün Kestane",
@@ -2428,7 +2428,7 @@
       {
         "slug": "donuk-meyveler",
         "title": "Donuk Meyveler",
-        "img": "img/urunler/visne-konserve.jpg",
+        "img": "img/urunler/visne-konserve.jpg?v=13",
         "urunler": [
           {
             "urun": "Dondurulmuş Çilek Kase",
@@ -2469,12 +2469,12 @@
     "title": "Pasta Dekorasyon",
     "short": "Dekor sosları, dekoratif drajeler, gıda boyaları, dekor çikolata",
     "desc": "Vitrin pastalarınıza son dokunuşu katacak dekor sosları, dekoratif drajeler, gıda boyaları ve dekor çikolatalar.",
-    "img": "img/urunler/cat-pasta-dekorasyon.jpg",
+    "img": "img/urunler/cat-pasta-dekorasyon.jpg?v=13",
     "items": [
       {
         "slug": "dekor-soslari",
         "title": "Dekor Sosları",
-        "img": "img/urunler/dekor-soslari.jpg",
+        "img": "img/urunler/dekor-soslari.jpg?v=13",
         "urunler": [
           {
             "urun": "Dr. Gusto Parlatıcı Sprey",
@@ -2491,7 +2491,7 @@
       {
         "slug": "dekoratif-drajeler",
         "title": "Dekoratif Drajeler",
-        "img": "img/urunler/dekoratif-drajeler.jpg",
+        "img": "img/urunler/dekoratif-drajeler.jpg?v=13",
         "urunler": [
           {
             "urun": "20 cm Gold Mum",
@@ -2753,7 +2753,7 @@
       {
         "slug": "gida-boyalari",
         "title": "Gıda Boyaları",
-        "img": "img/urunler/gida-boyalari.jpg",
+        "img": "img/urunler/gida-boyalari.jpg?v=13",
         "urunler": [
           {
             "urun": "Dr. Gusto Altın Varak 16x16",
@@ -3000,7 +3000,7 @@
       {
         "slug": "dekor-cikolatalar",
         "title": "Dekor Çikolatalar",
-        "img": "img/urunler/dekor-cikolatalar.jpg",
+        "img": "img/urunler/dekor-cikolatalar.jpg?v=13",
         "urunler": [
           {
             "urun": "Barlo Chocolate Beyaz Bukle Çikolata 7 mm",
@@ -3136,12 +3136,12 @@
     "title": "Ekipman",
     "short": "Pasta altlıkları, kase-kapsül ambalajlar, kalıp ve mutfak ekipmanları",
     "desc": "Pastane ve imalathaneler için dayanıklı pasta altlıkları, servis kaseleri, kapsüller, kalıplar, sıkma torbaları ve mutfak ekipmanları.",
-    "img": "img/urunler/cat-ekipman.jpg",
+    "img": "img/urunler/cat-ekipman.jpg?v=13",
     "items": [
       {
         "slug": "pasta-altliklari",
         "title": "Pasta Altlıkları",
-        "img": "img/urunler/pasta-altliklari.jpg",
+        "img": "img/urunler/pasta-altliklari.jpg?v=13",
         "urunler": [
           {
             "urun": "11x11 cm Beyaz Kare Tek Pasta Altı 3 mm",
@@ -3323,7 +3323,7 @@
       {
         "slug": "ambalaj-ve-kapsuller",
         "title": "Ambalaj, Kase & Kapsüller",
-        "img": "img/urunler/cat-ekipman.jpg",
+        "img": "img/urunler/cat-ekipman.jpg?v=13",
         "urunler": [
           {
             "urun": "270 cc Trend Kapaklı Kavanoz",
@@ -3490,7 +3490,7 @@
       {
         "slug": "kalip-ve-mutfak-ekipmanlari",
         "title": "Kalıp, Sıkma Torbası & Ekipman",
-        "img": "img/urunler/cat-ekipman.jpg",
+        "img": "img/urunler/cat-ekipman.jpg?v=13",
         "urunler": [
           {
             "urun": "Aşçı Fırça No:5",

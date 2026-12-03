@@ -539,7 +539,7 @@ function renderLoginPage(errorMsg = "") {
   return `<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yönetim Girişi | Carma Pastacılık</title>
-<link rel="icon" href="/img/carma-favicon.png?v=12" type="image/png">
+<link rel="icon" href="/img/carma-favicon.png?v=13" type="image/png">
 <style>
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font:15px/1.5 system-ui,-apple-system,sans-serif;background:radial-gradient(circle at top right,#fdecef,#f4f4f7 55%);color:#17171a}
@@ -558,7 +558,7 @@ button:hover{background:#9b0d24}
 .back:hover{color:#c8102e}
 </style></head><body>
 <div class="login-card">
-  <div class="logo-wrap"><img src="/img/logo.png?v=12" alt="Carma Pastacılık"></div>
+  <div class="logo-wrap"><img src="/img/logo.png?v=13" alt="Carma Pastacılık"></div>
   <h1>Yönetim Paneli</h1>
   <p class="sub">Başvuruları ve Pasta Tasarla taleplerini yönetmek için giriş yapın.</p>
   ${errorMsg ? `<div class="err">${escapeHtml(errorMsg)}</div>` : ""}
@@ -741,7 +741,7 @@ app.get("/admin", requireAuth, (req, res) => {
     .join("");
 
   const page = `<!doctype html><html lang="tr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yönetim Paneli | Carma Pastacılık</title><link rel="icon" href="/img/carma-favicon.png?v=12" type="image/png">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yönetim Paneli | Carma Pastacılık</title><link rel="icon" href="/img/carma-favicon.png?v=13" type="image/png">
 <style>
 *{box-sizing:border-box}
 body{font:14px/1.5 system-ui,-apple-system,sans-serif;margin:0;background:#f4f5f7;color:#1a1a1d}
